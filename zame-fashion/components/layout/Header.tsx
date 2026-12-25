@@ -21,7 +21,7 @@ const categories = [
 const navLinkClass =
   "inline-flex min-h-11 items-center font-body text-sm text-warm-gray hover:text-charcoal transition-colors relative group";
 const underline =
-  "absolute bottom-1.5 left-0 w-0 h-0.5 bg-gold transition-all duration-300 group-hover:w-full";
+  "pointer-events-none absolute bottom-1.5 left-0 w-0 h-0.5 bg-gold transition-all duration-300 group-hover:w-full";
 
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -86,12 +86,7 @@ export function Header() {
           <nav className="hidden lg:flex items-center gap-7" aria-label="Main">
             <Link href="/" className={navLinkClass}>Home<span className={underline} /></Link>
             <Link href="/shop/" className={navLinkClass}>Shop<span className={underline} /></Link>
-            <div
-              ref={catRef}
-              className="relative"
-              onMouseEnter={() => setCatOpen(true)}
-              onMouseLeave={() => setCatOpen(false)}
-            >
+            <div ref={catRef} className="relative z-50">
               <button
                 type="button"
                 className={cn(navLinkClass, "gap-1")}
@@ -105,8 +100,8 @@ export function Header() {
               </button>
               <div
                 className={cn(
-                  "absolute left-1/2 -translate-x-1/2 top-full pt-1 transition-all duration-200",
-                  catOpen ? "visible opacity-100 translate-y-0" : "invisible opacity-0 translate-y-1"
+                  "absolute left-1/2 -translate-x-1/2 top-full z-50 pt-1 transition-all duration-200",
+                  catOpen ? "visible opacity-100 translate-y-0 pointer-events-auto" : "invisible opacity-0 translate-y-1 pointer-events-none"
                 )}
               >
                 <div className="w-56 rounded-card border border-champagne/60 bg-white shadow-hover p-2">

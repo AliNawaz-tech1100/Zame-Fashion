@@ -13,6 +13,7 @@ import { useCart } from "@/hooks/useCart";
 import { useWishlist } from "@/hooks/useWishlist";
 import { useRecentlyViewed } from "@/hooks/useRecentlyViewed";
 import { formatPrice, cn, categoryLabel } from "@/lib/utils";
+import { galleryIndexForColor } from "@/lib/colorImages";
 import { Product } from "@/types";
 import { Heart, Truck, Shield, RotateCcw, ChevronRight, ZoomIn, X, Banknote } from "lucide-react";
 
@@ -130,7 +131,7 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
                 </label>
                 <div className="flex items-center gap-2 flex-wrap">
                   {product.colors.map((color) => (
-                    <button key={color.name} aria-label={`Select colour ${color.name}`} aria-pressed={selectedColor === color.name} onClick={() => { setSelectedColor(color.name); const idx = product.colors!.findIndex((c) => c.name === color.name); if (idx >= 0 && product.images.length > 1) { const n = product.images.length; const c = product.colors!.length; const offset = n > c ? 1 : 0; const lastColour = n >= c + 2 ? n - 2 : n - 1; setSelectedImage(Math.max(0, Math.min(idx + offset, lastColour))); } }}
+                    <button key={color.name} aria-label={`Select colour ${color.name}`} aria-pressed={selectedColor === color.name} onClick={() => { setSelectedColor(color.name); if ((product.colors?.length ?? 0) > 1 && product.images.length > 1) setSelectedImage(galleryIndexForColor(product.slug, color.name, product.images.length)); }}
                       className={cn("w-11 h-11 rounded-full border-2 transition-all shrink-0", selectedColor === color.name ? "border-gold scale-110 shadow-sm" : "border-champagne hover:border-gold")}
                       style={{ backgroundColor: color.hex }} title={color.name} />
                   ))}
