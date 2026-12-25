@@ -1,64 +1,52 @@
 "use client";
 
 import Link from "next/link";
-import { Button } from "@/components/ui/Button";
+import { ArrowRight } from "lucide-react";
 import { promoBanners } from "@/data/products";
 import { cn } from "@/lib/utils";
 
 export function PromoBanners() {
   return (
-    <section className="py-8 lg:py-12 bg-cream space-y-6">
-      {promoBanners.map((banner, index) => (
-        <div key={banner.id} className="max-w-7xl mx-auto px-4 sm:px-6">
+    <section className="py-6 lg:py-10 bg-cream">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-4 sm:space-y-5">
+        {promoBanners.map((banner, index) => (
           <div
+            key={banner.id}
             className={cn(
-              "relative rounded-card overflow-hidden min-h-[300px] sm:min-h-[400px] lg:min-h-[450px] flex items-center",
-              banner.align === "center" ? "justify-center text-center" :
-              banner.align === "right" ? "justify-end text-right" : "justify-start text-left"
+              "grid overflow-hidden rounded-card shadow-card sm:grid-cols-2",
+              index % 2 === 1 ? "bg-[#f3ddd3]" : "bg-[#f7e8dd]"
             )}
           >
-            {/* Background Image */}
-            <img
-              src={banner.desktopImage}
-              alt={banner.heading}
-              className="absolute inset-0 w-full h-full object-cover hidden sm:block"
-            />
-            <img
-              src={banner.mobileImage}
-              alt={banner.heading}
-              className="absolute inset-0 w-full h-full object-cover sm:hidden"
-            />
-            {/* Overlay */}
-            <div className={cn(
-              "absolute inset-0",
-              banner.overlay === "dark" ? "bg-charcoal/50" :
-              banner.overlay === "light" ? "bg-white/40" : ""
-            )} />
-            {/* Content */}
-            <div className={cn(
-              "relative z-10 p-8 sm:p-12 lg:p-16 max-w-xl",
-              banner.align === "center" ? "mx-auto" : ""
-            )}>
+            <div className={cn("relative h-44 sm:h-56 lg:h-64", index % 2 === 1 && "sm:order-2")}>
+              <img
+                src={banner.desktopImage}
+                alt={banner.heading}
+                className="absolute inset-0 h-full w-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div className="flex flex-col items-start justify-center gap-2 p-5 sm:p-8 lg:p-10">
               {banner.badge && (
-                <span className="inline-block bg-gold text-white font-body text-xs font-semibold uppercase tracking-wider px-4 py-1.5 rounded-pill mb-4">
+                <span className="inline-block rounded-pill bg-charcoal px-3 py-1 font-body text-[11px] font-semibold uppercase tracking-wider text-white">
                   {banner.badge}
                 </span>
               )}
-              <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 leading-tight">
+              <h2 className="font-display text-3xl font-bold leading-tight text-charcoal sm:text-4xl">
                 {banner.heading}
               </h2>
-              <p className="font-body text-sm sm:text-base text-white/80 leading-relaxed mb-6 max-w-md">
+              <p className="font-body text-base font-medium leading-relaxed text-charcoal/80 sm:text-lg">
                 {banner.description}
               </p>
-              <Link href={banner.ctaLink}>
-                <Button size="lg" className="bg-white text-charcoal hover:bg-cream">
-                  {banner.cta}
-                </Button>
+              <Link
+                href={banner.ctaLink}
+                className="mt-2 inline-flex min-h-11 items-center gap-2 rounded-pill bg-charcoal px-6 py-2.5 font-body text-sm font-semibold text-white transition-colors hover:bg-gold-dark"
+              >
+                {banner.cta} <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </div>
-        </div>
-      ))}
+        ))}
+      </div>
     </section>
   );
 }

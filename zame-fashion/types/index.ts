@@ -53,6 +53,7 @@ export interface Product {
   reviews?: ProductReview[];
   featured: boolean;
   newArrival: boolean;
+  createdAt?: string;
   bestSeller: boolean;
 }
 

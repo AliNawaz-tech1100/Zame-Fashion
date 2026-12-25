@@ -10,12 +10,11 @@ import { ProductTabs } from "@/components/ui/ProductTabs";
 import { ProductReviews } from "@/components/ui/ProductReviews";
 import { ProductCard } from "@/components/sections/ProductCard";
 import { useCart } from "@/hooks/useCart";
-import { useWishlist } from "@/hooks/useWishlist";
 import { useRecentlyViewed } from "@/hooks/useRecentlyViewed";
 import { formatPrice, cn, categoryLabel } from "@/lib/utils";
 import { galleryIndexForColor } from "@/lib/colorImages";
 import { Product } from "@/types";
-import { Heart, Truck, Shield, RotateCcw, ChevronRight, ZoomIn, X, Banknote } from "lucide-react";
+import { Truck, Shield, RotateCcw, ChevronRight, ZoomIn, X, Banknote } from "lucide-react";
 
 interface ProductDetailsProps {
   product: Product;
@@ -30,9 +29,7 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
   const [zoomOpen, setZoomOpen] = useState(false);
 
   const addItem = useCart((s) => s.addItem);
-  const { isInWishlist, toggleItem } = useWishlist();
   const { addItem: addRecentlyViewed } = useRecentlyViewed();
-  const inWishlist = isInWishlist(product.id);
 
   useEffect(() => {
     addRecentlyViewed(product);
@@ -100,12 +97,14 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
               {product.name}
             </h1>
 
-            <div className="flex items-center gap-3 mb-4">
-              <RatingStars rating={product.rating} size="md" showValue />
-              <span className="font-body text-sm text-warm-gray">
-                ({product.reviewCount} reviews)
-              </span>
-            </div>
+            {product.reviewCount > 0 && (
+              <div className="flex items-center gap-3 mb-4">
+                <RatingStars rating={product.rating} size="md" showValue />
+                <span className="font-body text-sm text-warm-gray">
+                  ({product.reviewCount} reviews)
+                </span>
+              </div>
+            )}
 
             <div className="flex items-center gap-3 mb-5 flex-wrap">
               {hasSale ? (
@@ -168,10 +167,6 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
                 <Button size="lg" variant="secondary" className="flex-1 sm:flex-none" disabled={outOfStock} onClick={() => { addItem(product, quantity, selectedSize, selectedColor); window.location.href = "/checkout/"; }}>
                   Buy Now
                 </Button>
-                <button onClick={() => toggleItem(product)}
-                  className={cn("w-12 h-12 rounded-input border-2 flex items-center justify-center transition-all shrink-0", inWishlist ? "border-soft-pink bg-soft-pink/10 text-red-500" : "border-champagne text-charcoal hover:border-gold")}>
-                  <Heart className={cn("w-5 h-5", inWishlist && "fill-current")} />
-                </button>
               </div>
             </div>
 
@@ -220,8 +215,8 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
         {/* Product Tabs */}
         <ProductTabs product={product} />
 
-        {/* Product Reviews */}
-        <ProductReviews product={product} />
+        {/* Product Reviews — only once real reviews exist */}
+        {product.reviewCount > 0 && <ProductReviews product={product} />}
 
         {/* Related Products */}
         {related.length > 0 && (

@@ -123,6 +123,7 @@ export function mapSanityProduct(doc: SanityProductDoc): Product {
     metaDescription: doc.seo?.metaDescription,
     featured: doc.featured ?? false,
     newArrival: doc.newArrival ?? false,
+    createdAt: doc._createdAt,
     bestSeller: doc.bestSeller ?? false,
   };
 }

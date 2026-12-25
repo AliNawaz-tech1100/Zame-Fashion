@@ -18,26 +18,13 @@ const footerLinks = {
   help: [
     { href: "/shipping-returns/", label: "Shipping & Delivery" },
     { href: "/shipping-returns/", label: "Returns & Exchanges" },
-    { href: "/blog/", label: "FAQs & Guides" },
     { href: "/contact/", label: "Contact Us" },
   ],
   company: [
     { href: "/about/", label: "About Zame Fashion" },
-    { href: "/about/", label: "Our Story" },
     { href: "/blog/", label: "Blog" },
-    { href: "/affiliate-disclosure/", label: "Affiliate Disclosure" },
-  ],
-  account: [
-    { href: "/account/", label: "My Account" },
-    { href: "/account/?tab=orders", label: "My Orders" },
-    { href: "/account/?tab=wishlist", label: "My Wishlist" },
-    { href: "/cart/", label: "Shopping Cart" },
   ],
 };
-
-const socialLinks = [
-  { label: "Instagram", href: "https://instagram.com/zame_fashion" },
-];
 
 export function Footer() {
   return (
@@ -67,7 +54,7 @@ export function Footer() {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 lg:py-16">
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-8 lg:gap-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 lg:gap-8">
           {/* Brand */}
           <div className="col-span-2 sm:col-span-3 lg:col-span-2">
             <Link href="/" className="flex items-center gap-2 mb-4">
@@ -81,19 +68,6 @@ export function Footer() {
             <p className="font-body text-sm text-gray-400 leading-relaxed mb-6 max-w-xs">
               Cute hair accessories, socks & winter caps for kids — hair clips, bows, headbands and crochet keychains, delivered across Pakistan with Cash on Delivery.
             </p>
-            <div className="flex items-center gap-3 mb-6">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-body text-xs text-gray-400 hover:text-gold transition-colors"
-                >
-                  {social.label}
-                </a>
-              ))}
-            </div>
             <div className="flex items-center gap-3">
               <a href="https://instagram.com/zame_fashion" target="_blank" rel="noopener noreferrer" className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold transition-colors" aria-label="Instagram">
                 <Instagram className="w-5 h-5" />
@@ -140,17 +114,6 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Account */}
-          <div>
-            <h3 className="font-display text-base font-semibold mb-4">Account</h3>
-            <ul className="space-y-2.5">
-              {footerLinks.account.map((link) => (
-                <li key={link.href + link.label}>
-                  <Link href={link.href} className="inline-flex min-h-9 items-center font-body text-sm text-gray-400 hover:text-gold transition-colors">{link.label}</Link>
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
 
         {/* Bottom */}
@@ -161,10 +124,6 @@ export function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
             <Link href="/privacy-policy/" className="font-body text-xs text-gray-500 hover:text-gold transition-colors">Privacy Policy</Link>
             <Link href="/terms/" className="font-body text-xs text-gray-500 hover:text-gold transition-colors">Terms & Conditions</Link>
-            <Link href="/privacy-policy/" className="font-body text-xs text-gray-500 hover:text-gold transition-colors">Cookie Policy</Link>
-            <Link href="/affiliate-disclosure/" className="font-body text-xs text-gray-500 hover:text-gold transition-colors">Affiliate Disclosure</Link>
-            <Link href="/disclaimer/" className="font-body text-xs text-gray-500 hover:text-gold transition-colors">Disclaimer</Link>
-            <Link href="/blog/" className="font-body text-xs text-gray-500 hover:text-gold transition-colors">Blog</Link>
           </div>
         </div>
       </div>

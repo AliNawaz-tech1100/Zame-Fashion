@@ -21,7 +21,7 @@ export function Hero() {
             </div>
             <h1 className="font-display text-[2rem] leading-[1.15] sm:text-5xl lg:text-6xl font-bold text-charcoal leading-tight mb-6">
               Cute Hair Accessories, Socks & Winter Caps{" "}
-              <span className="text-gold">for Kids</span>
+              <span className="text-gold-dark">for Kids</span>
             </h1>
             <p className="font-body text-base sm:text-lg text-warm-gray leading-relaxed mb-6 sm:mb-8 max-w-lg mx-auto lg:mx-0">
               Adorable hair clips, bows, headbands, crochet keychains, cosy socks and winter caps
@@ -34,11 +34,14 @@ export function Hero() {
                 </Button>
               </Link>
               <Link href="/shop/?new=true" className="w-full sm:w-auto">
-                <Button variant="secondary" size="lg" className="w-full sm:w-auto">
+                <Button variant="secondary" size="lg" className="w-full sm:w-auto border-2 border-charcoal/70 text-charcoal hover:bg-charcoal hover:text-white">
                   New Arrivals
                 </Button>
               </Link>
             </div>
+            <p className="mt-4 font-body text-sm font-semibold text-charcoal">
+              Prices from Rs 249 · Cash on Delivery available
+            </p>
           </div>
 
           {/* Image */}
@@ -50,7 +53,7 @@ export function Hero() {
                 <img src="https://cdn.sanity.io/images/95981i5a/production/17adc19495be944343765ef5273a5d407c493559-900x1200.jpg?w=700&q=80&fit=max" alt="Polka dot bow hair clips for girls" className="w-full aspect-square object-cover rounded-card" />
                 <img src="https://cdn.sanity.io/images/95981i5a/production/81b24aefdf928834adce6295007106ed486d12d1-1200x1200.jpg?w=700&q=80&fit=max" alt="Reindeer antler winter cap for kids" className="w-full aspect-square object-cover rounded-card" />
                 <img src="https://cdn.sanity.io/images/95981i5a/production/bf749330a4bbd1d014eea8ff8a4cae3c97dc5092-1200x900.jpg?w=700&q=80&fit=max" alt="Handmade crochet flower bouquet keychains" className="w-full aspect-square object-cover rounded-card" />
-                <img src="https://cdn.sanity.io/images/95981i5a/production/a51c7993a8076855cb811e1f9adec3d253872d73-1200x1200.jpg?w=700&q=80&fit=max" alt="Cute ribbed socks for kids" className="w-full aspect-square object-cover rounded-card" />
+                <img src="https://cdn.sanity.io/images/95981i5a/production/ab0dfe4f6922b5c5d956be88183f6334387a231e-1000x1200.jpg?w=700&q=80&fit=max" alt="Cute ribbed socks for kids" className="w-full aspect-square object-cover rounded-card" />
               </div>
               {/* Floating badge */}
               <div className="absolute bottom-2 left-2 sm:-bottom-4 sm:-left-4 bg-white rounded-card shadow-hover px-3 py-2 sm:px-5 sm:py-3 max-w-[calc(100%-1rem)] flex items-center gap-3">

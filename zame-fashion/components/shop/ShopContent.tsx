@@ -61,7 +61,13 @@ export function ShopContent({
     }
     if (selectedCategory !== "all") result = result.filter((p) => p.category === selectedCategory);
     if (collectionParam) result = result.filter((p) => p.collection === collectionParam);
-    if (newParam) result = result.filter((p) => p.newArrival);
+    if (newParam) {
+      // All launch products are flagged New Arrival in Sanity, so "New
+      // Arrivals" = the 8 most recently added products.
+      result = [...result]
+        .sort((a, b) => (b.createdAt || "").localeCompare(a.createdAt || ""))
+        .slice(0, 8);
+    }
     if (saleParam) result = result.filter((p) => p.salePrice && p.salePrice < p.price);
     if (bestsellerParam) result = result.filter((p) => p.bestSeller);
     result = result.filter((p) => {
@@ -73,7 +79,7 @@ export function ShopContent({
       case "price-desc": result.sort((a, b) => (b.salePrice || b.price) - (a.salePrice || a.price)); break;
       case "bestseller": result.sort((a, b) => (b.bestSeller ? 1 : 0) - (a.bestSeller ? 1 : 0)); break;
       case "rating": result.sort((a, b) => b.rating - a.rating); break;
-      default: result.sort((a, b) => (b.newArrival ? 1 : 0) - (a.newArrival ? 1 : 0));
+      default: result.sort((a, b) => (b.createdAt || "").localeCompare(a.createdAt || ""));
     }
     return result;
   }, [products, selectedCategory, sortBy, newParam, saleParam, bestsellerParam, priceRange, collectionParam, searchQuery]);

@@ -1,11 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { Heart, ShoppingBag } from "lucide-react";
+import { ShoppingBag } from "lucide-react";
 import { Product } from "@/types";
 import { Badge } from "@/components/ui/Badge";
 import { useCart } from "@/hooks/useCart";
-import { useWishlist } from "@/hooks/useWishlist";
 import { formatPrice } from "@/lib/utils";
 import { cn } from "@/lib/utils";
 
@@ -16,8 +15,6 @@ interface ProductCardProps {
 
 export function ProductCard({ product, className }: ProductCardProps) {
   const addItem = useCart((s) => s.addItem);
-  const { isInWishlist, toggleItem } = useWishlist();
-  const inWishlist = isInWishlist(product.id);
   const hasSale = product.salePrice && product.salePrice < product.price;
   const discount = hasSale
     ? Math.round(((product.price - product.salePrice!) / product.price) * 100)
@@ -39,22 +36,6 @@ export function ProductCard({ product, className }: ProductCardProps) {
             {product.newArrival && !hasSale && <Badge variant="new">New</Badge>}
             {product.bestSeller && <Badge variant="bestseller">Best Seller</Badge>}
           </div>
-          {/* Wishlist */}
-          <button
-            onClick={(e) => {
-              e.preventDefault();
-              toggleItem(product);
-            }}
-            className={cn(
-              "absolute top-2 right-2 sm:top-3 sm:right-3 w-11 h-11 rounded-full flex items-center justify-center transition-all duration-200",
-              inWishlist
-                ? "bg-soft-pink text-red-500"
-                : "bg-white/80 backdrop-blur-sm text-charcoal hover:bg-white"
-            )}
-            aria-label="Add to wishlist"
-          >
-            <Heart className={cn("w-4 h-4", inWishlist && "fill-current")} />
-          </button>
           {/* Quick add */}
           <div className="absolute bottom-0 left-0 right-0 p-2 sm:p-3 lg:translate-y-full lg:group-hover:translate-y-0 transition-transform duration-300">
             <button

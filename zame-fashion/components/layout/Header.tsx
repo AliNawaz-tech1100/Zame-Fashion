@@ -4,9 +4,8 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Search, Heart, ShoppingBag, Menu, X, ChevronDown } from "lucide-react";
+import { Search, ShoppingBag, Menu, X, ChevronDown } from "lucide-react";
 import { useCart } from "@/hooks/useCart";
-import { useWishlist } from "@/hooks/useWishlist";
 import { cn } from "@/lib/utils";
 
 const categories = [
@@ -30,7 +29,6 @@ export function Header() {
   const [searchQuery, setSearchQuery] = useState("");
   const router = useRouter();
   const cartCount = useCart((s) => s.getTotalItems());
-  const wishlistCount = useWishlist((s) => s.items.length);
   const catRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -126,12 +124,6 @@ export function Header() {
             <button onClick={() => setSearchOpen(!searchOpen)} className={iconBtn} aria-label="Search" aria-expanded={searchOpen}>
               <Search className="w-5 h-5 text-charcoal" />
             </button>
-            <Link href="/account/?tab=wishlist" className={iconBtn} aria-label="Wishlist">
-              <Heart className="w-5 h-5 text-charcoal" />
-              {wishlistCount > 0 && (
-                <span className="absolute top-1 right-1 w-4 h-4 bg-gold text-white text-[10px] font-bold rounded-full flex items-center justify-center">{wishlistCount}</span>
-              )}
-            </Link>
             <Link href="/cart/" className={iconBtn} aria-label="Cart">
               <ShoppingBag className="w-5 h-5 text-charcoal" />
               {cartCount > 0 && (
