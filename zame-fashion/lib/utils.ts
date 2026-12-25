@@ -28,6 +28,7 @@ const CATEGORY_LABELS: Record<string, string> = {
   keychains: "Keychains",
   "kids-socks": "Kids Socks",
   "winter-caps": "Winter Caps",
+  "winter-sale": "Winter Sale",
 };
 
 /** Clean display name for a category slug (never the SEO title). */

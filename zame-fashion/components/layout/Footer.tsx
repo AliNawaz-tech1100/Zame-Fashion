@@ -4,6 +4,7 @@ import { Instagram, Mail, Phone, MapPin, CreditCard, Truck, Shield, RotateCcw } 
 
 const footerLinks = {
   shop: [
+    { href: "/shop/?category=winter-sale", label: "❄ Winter Sale" },
     { href: "/shop/", label: "All Products" },
     { href: "/shop/?new=true", label: "New Arrivals" },
     { href: "/shop/?bestseller=true", label: "Best Sellers" },

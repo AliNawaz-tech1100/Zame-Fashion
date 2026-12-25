@@ -18,6 +18,18 @@ export const collections: Collection[] = [
 // ─── PROMO BANNERS (real offer images) ───────────────────────────────
 export const promoBanners: PromoBannerData[] = [
   {
+    id: "pb0-winter-sale",
+    desktopImage: "https://cdn.sanity.io/images/95981i5a/production/e506b24c130f646a519e4d683d1a5c7156ad64f1-1200x1200.jpg?w=900&q=80&fit=max",
+    mobileImage: "https://cdn.sanity.io/images/95981i5a/production/e506b24c130f646a519e4d683d1a5c7156ad64f1-1200x1200.jpg?w=900&q=80&fit=max",
+    heading: "Winter Sale — Bundle Deals",
+    description: "Cap + socks + hair accessory sets from Rs 1,799 · Save up to Rs 449, free delivery on Rs 2,000+.",
+    cta: "Shop Winter Sale",
+    ctaLink: "/shop/?category=winter-sale",
+    badge: "❄ Winter Sale",
+    align: "left",
+    overlay: "dark",
+  },
+  {
     id: "pb1",
     desktopImage: "https://cdn.sanity.io/images/95981i5a/production/f8d9a79045f7393c1adcb82a989c6cf13a473ca5-960x1200.jpg?w=900&q=80&fit=max",
     mobileImage: "https://cdn.sanity.io/images/95981i5a/production/f8d9a79045f7393c1adcb82a989c6cf13a473ca5-960x1200.jpg?w=900&q=80&fit=max",
@@ -69,6 +81,7 @@ export const brandValues: BrandValue[] = [
 export const homepageContent = {
   announcement: {
     messages: [
+      "❄ Winter Sale — bundle deals from Rs 1,799, save up to Rs 449",
       "🎀 Opening Discount — up to 50% off kids' favourites",
       "🚚 Delivery Rs 250 · Free on orders of Rs 2,000 or more",
       "💰 Cash on Delivery available nationwide",

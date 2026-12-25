@@ -84,6 +84,11 @@ export function Header() {
           <nav className="hidden lg:flex items-center gap-7" aria-label="Main">
             <Link href="/" className={navLinkClass}>Home<span className={underline} /></Link>
             <Link href="/shop/" className={navLinkClass}>Shop<span className={underline} /></Link>
+            <Link href="/shop/?category=winter-sale" className="inline-flex min-h-11 items-center gap-1.5 font-body text-sm font-bold text-rosewood hover:text-charcoal transition-colors relative group">
+              <span aria-hidden="true">❄</span>Winter Sale
+              <span className="rounded-pill bg-rosewood px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">Save</span>
+              <span className={underline} />
+            </Link>
             <div ref={catRef} className="relative z-50">
               <button
                 type="button"
@@ -155,6 +160,14 @@ export function Header() {
         )}
       >
         <nav className="px-4 py-3" aria-label="Mobile">
+          <Link
+            href="/shop/?category=winter-sale"
+            onClick={() => setMobileOpen(false)}
+            className="mb-1 flex min-h-11 items-center gap-2 rounded-lg bg-rosewood/10 px-3 font-body text-base font-bold text-rosewood transition-colors hover:bg-rosewood/20"
+          >
+            <span aria-hidden="true">❄</span> Winter Sale — Bundle Deals
+            <span className="rounded-pill bg-rosewood px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">Save</span>
+          </Link>
           {[
             { href: "/", label: "Home" },
             { href: "/shop/", label: "Shop All" },

@@ -41,7 +41,7 @@ export function ShopContent({
   const [selectedCategory, setSelectedCategory] = useState(categoryParam === "hair-clips" ? "cute-kids-hair-clips" : categoryParam || "all");
   const [sortBy, setSortBy] = useState("newest");
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
-  const [priceRange, setPriceRange] = useState<[number, number]>([0, 2000]);
+  const [priceRange, setPriceRange] = useState<[number, number]>([0, 3000]);
 
   const allCategories = useMemo(() => {
     const fromProducts = products.map((p) => p.category).filter(Boolean);
@@ -86,11 +86,11 @@ export function ShopContent({
 
   const activeFiltersCount = [
     selectedCategory !== "all", newParam, saleParam, bestsellerParam, collectionParam !== "",
-    priceRange[0] > 0 || priceRange[1] < 2000,
+    priceRange[0] > 0 || priceRange[1] < 3000,
     searchQuery.trim() !== "",
   ].filter(Boolean).length;
 
-  const pageTitle = saleParam ? "Sale" : newParam ? "New Arrivals" : bestsellerParam ? "Best Sellers" : collectionParam ? `${collectionParam.charAt(0).toUpperCase() + collectionParam.slice(1)} Collection` : searchQuery ? `Search: “${searchQuery}”` : "Shop All";
+  const pageTitle = saleParam ? "Sale" : newParam ? "New Arrivals" : bestsellerParam ? "Best Sellers" : collectionParam ? `${collectionParam.charAt(0).toUpperCase() + collectionParam.slice(1)} Collection` : searchQuery ? `Search: “${searchQuery}”` : selectedCategory !== "all" ? categoryLabel(selectedCategory) : "Shop All";
 
   return (
     <div className="min-h-screen bg-cream">
@@ -122,7 +122,7 @@ export function ShopContent({
               <div>
                 <h3 className="font-display text-base font-semibold mb-3">Price Range</h3>
                 <div className="px-2">
-                  <input type="range" min="0" max="2000" step="50" value={priceRange[1]}
+                  <input type="range" min="0" max="3000" step="50" value={priceRange[1]}
                     onChange={(e) => setPriceRange([priceRange[0], Number(e.target.value)])}
                     className="w-full accent-gold" />
                   <div className="flex justify-between mt-2 font-body text-xs text-warm-gray">
@@ -131,7 +131,7 @@ export function ShopContent({
                 </div>
               </div>
               {activeFiltersCount > 0 && (
-                <button onClick={() => { setSelectedCategory("all"); setPriceRange([0, 2000]); window.history.replaceState(null, "", "/shop/"); }}
+                <button onClick={() => { setSelectedCategory("all"); setPriceRange([0, 3000]); window.history.replaceState(null, "", "/shop/"); }}
                   className="w-full py-2 text-sm font-body text-gold hover:text-gold-dark transition-colors">Clear All Filters</button>
               )}
             </div>
