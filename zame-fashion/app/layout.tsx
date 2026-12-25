@@ -74,13 +74,27 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_PK",
     siteName: "ZAMÉ Fashion",
-    images: ["https://cdn.sanity.io/images/95981i5a/production/9e1d7db4e88bb1194877f61d4867c61582f6a5a4-1200x1200.jpg?w=1200&q=80&fit=max"],
+    images: [
+      {
+        url: "https://zamefashion.com/Logo.png?v=2",
+        width: 1254,
+        height: 1254,
+        alt: "ZAMÉ Fashion logo",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Kids Hair Accessories, Socks & Winter Caps | ZAMÉ Pakistan",
     description: "Shop cute kids hair clips, bows, headbands, crochet keychains, socks and winter caps online in Pakistan. COD available.",
-    images: ["https://cdn.sanity.io/images/95981i5a/production/9e1d7db4e88bb1194877f61d4867c61582f6a5a4-1200x1200.jpg?w=1200&q=80&fit=max"],
+    images: [
+      {
+        url: "https://zamefashion.com/Logo.png?v=2",
+        width: 1254,
+        height: 1254,
+        alt: "ZAMÉ Fashion logo",
+      },
+    ],
   },
   robots: {
     index: true,
