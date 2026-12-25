@@ -19,3 +19,21 @@ export function slugify(text: string): string {
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
 }
+
+const CATEGORY_LABELS: Record<string, string> = {
+  "cute-kids-hair-clips": "Hair Clips",
+  "hair-clips": "Hair Clips",
+  "hair-bows": "Hair Bows",
+  headbands: "Headbands",
+  keychains: "Keychains",
+  "kids-socks": "Kids Socks",
+  "winter-caps": "Winter Caps",
+};
+
+/** Clean display name for a category slug (never the SEO title). */
+export function categoryLabel(slug: string): string {
+  return (
+    CATEGORY_LABELS[slug] ||
+    slug.replace(/-/g, " ").replace(/\b\w/g, (l) => l.toUpperCase())
+  );
+}

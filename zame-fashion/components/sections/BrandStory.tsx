@@ -10,7 +10,7 @@ export function BrandStory() {
   return (
     <section className="py-16 lg:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Image */}
           <div className="relative order-2 lg:order-1">
             <div className="relative aspect-[4/5] rounded-card overflow-hidden shadow-card">
@@ -21,7 +21,7 @@ export function BrandStory() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-charcoal/30 to-transparent" />
             </div>
-            <div className="absolute -bottom-6 -right-6 lg:-right-10 bg-gold text-white rounded-card p-6 shadow-hover max-w-[200px]">
+            <div className="absolute bottom-3 right-3 sm:-bottom-6 sm:-right-6 lg:-right-10 bg-gold text-white rounded-card p-4 sm:p-6 shadow-hover max-w-[200px]">
               <p className="font-display text-3xl font-bold">COD</p>
               <p className="font-body text-sm">Delivery Rs 250 · Free Rs 2,000+</p>
             </div>

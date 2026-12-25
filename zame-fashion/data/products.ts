@@ -7,7 +7,7 @@ import type { BrandValue, Collection, PromoBannerData } from "@/types";
 
 // ─── SHOP-BY-CATEGORY TILES (real categories, link to shop filters) ──
 export const collections: Collection[] = [
-  { id: "cat1", name: "Hair Clips", slug: "hair-clips", image: "https://cdn.sanity.io/images/95981i5a/production/bdaaa812482c641f728e548e5b50c34dc60897cc-900x1200.jpg?w=800&q=80&fit=max", description: "Cute flower, fruit & rainbow clips for girls", productCount: 11 },
+  { id: "cat1", name: "Hair Clips", slug: "cute-kids-hair-clips", image: "https://cdn.sanity.io/images/95981i5a/production/bdaaa812482c641f728e548e5b50c34dc60897cc-900x1200.jpg?w=800&q=80&fit=max", description: "Cute flower, fruit & rainbow clips for girls", productCount: 11 },
   { id: "cat2", name: "Hair Bows", slug: "hair-bows", image: "https://cdn.sanity.io/images/95981i5a/production/17adc19495be944343765ef5273a5d407c493559-900x1200.jpg?w=800&q=80&fit=max", description: "Polka dot, tulip & large tail bows", productCount: 3 },
   { id: "cat3", name: "Headbands", slug: "headbands", image: "https://cdn.sanity.io/images/95981i5a/production/63d7101ba6088a34d6939e71ca9ff62e017fa99e-1200x960.jpg?w=800&q=80&fit=max", description: "Organza flower headbands in pretty colours", productCount: 1 },
   { id: "cat4", name: "Keychains", slug: "keychains", image: "https://cdn.sanity.io/images/95981i5a/production/bf749330a4bbd1d014eea8ff8a4cae3c97dc5092-1200x900.jpg?w=800&q=80&fit=max", description: "Handmade crochet flower keychains", productCount: 2 },
@@ -24,7 +24,7 @@ export const promoBanners: PromoBannerData[] = [
     heading: "Opening Discount",
     description: "Cute hair clips & bows from Rs 249. Limited time only — COD available, delivery Rs 250, free on orders of Rs 2,000 or more.",
     cta: "Shop Hair Clips",
-    ctaLink: "/shop/?category=hair-clips",
+    ctaLink: "/shop/?category=cute-kids-hair-clips",
     badge: "Limited Time",
     align: "left",
     overlay: "dark",

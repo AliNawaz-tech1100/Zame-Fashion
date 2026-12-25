@@ -145,7 +145,7 @@ export default function CheckoutPage() {
           </div>
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-8">
+        <div className="grid lg:grid-cols-3 gap-6 lg:gap-8">
           <div className="lg:col-span-2">
             {serverError && (
               <div className="bg-red-50 border border-red-200 text-red-700 rounded-input px-4 py-3 mb-4 flex items-start gap-2 font-body text-sm">
@@ -155,38 +155,38 @@ export default function CheckoutPage() {
             )}
 
             {step === "shipping" ? (
-              <form onSubmit={handleShippingSubmit} className="bg-white rounded-card p-6 shadow-card">
+              <form onSubmit={handleShippingSubmit} className="bg-white rounded-card p-4 sm:p-6 shadow-card">
                 <h2 className="font-display text-xl font-semibold text-charcoal mb-1">Shipping Information</h2>
                 <p className="font-body text-xs text-warm-gray mb-6">Delivered across Pakistan. Pay cash when your order arrives.</p>
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div className="sm:col-span-2">
                     <label className="block font-body text-sm font-medium text-charcoal mb-1.5">Full Name *</label>
-                    <input required type="text" value={formData.name} onChange={(e) => setField("name", e.target.value)} className={cn("w-full px-4 py-2.5 bg-cream border rounded-input font-body text-sm focus:outline-none focus:border-gold", fieldErrors.name ? "border-red-400" : "border-champagne")} placeholder="Enter your full name" />
+                    <input required type="text" value={formData.name} onChange={(e) => setField("name", e.target.value)} className={cn("w-full px-4 py-2.5 bg-cream border rounded-input font-body text-base sm:text-sm focus:outline-none focus:border-gold", fieldErrors.name ? "border-red-400" : "border-champagne")} placeholder="Enter your full name" />
                     {fieldErrors.name && <p className="font-body text-xs text-red-600 mt-1">{fieldErrors.name}</p>}
                   </div>
                   <div>
                     <label className="block font-body text-sm font-medium text-charcoal mb-1.5">Phone *</label>
-                    <input required type="tel" value={formData.phone} onChange={(e) => setField("phone", e.target.value)} className={cn("w-full px-4 py-2.5 bg-cream border rounded-input font-body text-sm focus:outline-none focus:border-gold", fieldErrors.phone ? "border-red-400" : "border-champagne")} placeholder="03XX-XXXXXXX" />
+                    <input required type="tel" value={formData.phone} onChange={(e) => setField("phone", e.target.value)} className={cn("w-full px-4 py-2.5 bg-cream border rounded-input font-body text-base sm:text-sm focus:outline-none focus:border-gold", fieldErrors.phone ? "border-red-400" : "border-champagne")} placeholder="03XX-XXXXXXX" />
                     {fieldErrors.phone && <p className="font-body text-xs text-red-600 mt-1">{fieldErrors.phone}</p>}
                   </div>
                   <div className="sm:col-span-2">
                     <label className="block font-body text-sm font-medium text-charcoal mb-1.5">Email <span className="text-warm-gray font-normal">(optional)</span></label>
-                    <input type="email" value={formData.email} onChange={(e) => setField("email", e.target.value)} className={cn("w-full px-4 py-2.5 bg-cream border rounded-input font-body text-sm focus:outline-none focus:border-gold", fieldErrors.email ? "border-red-400" : "border-champagne")} placeholder="you@example.com" />
+                    <input type="email" value={formData.email} onChange={(e) => setField("email", e.target.value)} className={cn("w-full px-4 py-2.5 bg-cream border rounded-input font-body text-base sm:text-sm focus:outline-none focus:border-gold", fieldErrors.email ? "border-red-400" : "border-champagne")} placeholder="you@example.com" />
                     {fieldErrors.email && <p className="font-body text-xs text-red-600 mt-1">{fieldErrors.email}</p>}
                   </div>
                   <div className="sm:col-span-2">
                     <label className="block font-body text-sm font-medium text-charcoal mb-1.5">Complete Delivery Address *</label>
-                    <input required type="text" value={formData.address} onChange={(e) => setField("address", e.target.value)} className={cn("w-full px-4 py-2.5 bg-cream border rounded-input font-body text-sm focus:outline-none focus:border-gold", fieldErrors.address ? "border-red-400" : "border-champagne")} placeholder="House #, Street, Area, Landmark" />
+                    <input required type="text" value={formData.address} onChange={(e) => setField("address", e.target.value)} className={cn("w-full px-4 py-2.5 bg-cream border rounded-input font-body text-base sm:text-sm focus:outline-none focus:border-gold", fieldErrors.address ? "border-red-400" : "border-champagne")} placeholder="House #, Street, Area, Landmark" />
                     {fieldErrors.address && <p className="font-body text-xs text-red-600 mt-1">{fieldErrors.address}</p>}
                   </div>
                   <div>
                     <label className="block font-body text-sm font-medium text-charcoal mb-1.5">City *</label>
-                    <input required type="text" value={formData.city} onChange={(e) => setField("city", e.target.value)} className={cn("w-full px-4 py-2.5 bg-cream border rounded-input font-body text-sm focus:outline-none focus:border-gold", fieldErrors.city ? "border-red-400" : "border-champagne")} placeholder="Lahore" />
+                    <input required type="text" value={formData.city} onChange={(e) => setField("city", e.target.value)} className={cn("w-full px-4 py-2.5 bg-cream border rounded-input font-body text-base sm:text-sm focus:outline-none focus:border-gold", fieldErrors.city ? "border-red-400" : "border-champagne")} placeholder="Lahore" />
                     {fieldErrors.city && <p className="font-body text-xs text-red-600 mt-1">{fieldErrors.city}</p>}
                   </div>
                   <div>
                     <label className="block font-body text-sm font-medium text-charcoal mb-1.5">Province *</label>
-                    <select required value={formData.province} onChange={(e) => setField("province", e.target.value)} className="w-full px-4 py-2.5 bg-cream border border-champagne rounded-input font-body text-sm focus:outline-none focus:border-gold">
+                    <select required value={formData.province} onChange={(e) => setField("province", e.target.value)} className="w-full px-4 py-2.5 bg-cream border border-champagne rounded-input font-body text-base sm:text-sm focus:outline-none focus:border-gold">
                       <option value="">Select Province</option>
                       <option value="Punjab">Punjab</option>
                       <option value="Sindh">Sindh</option>
@@ -199,24 +199,24 @@ export default function CheckoutPage() {
                   </div>
                   <div>
                     <label className="block font-body text-sm font-medium text-charcoal mb-1.5">Postal Code <span className="text-warm-gray font-normal">(optional)</span></label>
-                    <input type="text" value={formData.postalCode} onChange={(e) => setField("postalCode", e.target.value)} className="w-full px-4 py-2.5 bg-cream border border-champagne rounded-input font-body text-sm focus:outline-none focus:border-gold" placeholder="54000" />
+                    <input type="text" value={formData.postalCode} onChange={(e) => setField("postalCode", e.target.value)} className="w-full px-4 py-2.5 bg-cream border border-champagne rounded-input font-body text-base sm:text-sm focus:outline-none focus:border-gold" placeholder="54000" />
                   </div>
                   <div className="sm:col-span-2">
                     <label className="block font-body text-sm font-medium text-charcoal mb-1.5">Delivery Instructions <span className="text-warm-gray font-normal">(optional)</span></label>
-                    <textarea rows={2} value={formData.instructions} onChange={(e) => setField("instructions", e.target.value)} className="w-full px-4 py-2.5 bg-cream border border-champagne rounded-input font-body text-sm focus:outline-none focus:border-gold resize-none" placeholder="Any special instructions for delivery" />
+                    <textarea rows={2} value={formData.instructions} onChange={(e) => setField("instructions", e.target.value)} className="w-full px-4 py-2.5 bg-cream border border-champagne rounded-input font-body text-base sm:text-sm focus:outline-none focus:border-gold resize-none" placeholder="Any special instructions for delivery" />
                   </div>
                   <div className="sm:col-span-2">
                     <label className="block font-body text-sm font-medium text-charcoal mb-1.5">Order Notes <span className="text-warm-gray font-normal">(optional)</span></label>
-                    <textarea rows={2} value={formData.notes} onChange={(e) => setField("notes", e.target.value)} className="w-full px-4 py-2.5 bg-cream border border-champagne rounded-input font-body text-sm focus:outline-none focus:border-gold resize-none" placeholder="Notes about your order" />
+                    <textarea rows={2} value={formData.notes} onChange={(e) => setField("notes", e.target.value)} className="w-full px-4 py-2.5 bg-cream border border-champagne rounded-input font-body text-base sm:text-sm focus:outline-none focus:border-gold resize-none" placeholder="Notes about your order" />
                   </div>
                 </div>
-                <div className="mt-6 flex items-center justify-between">
+                <div className="mt-6 flex flex-col-reverse sm:flex-row sm:items-center sm:justify-between gap-3">
                   <Link href="/cart/" className="flex items-center gap-1 font-body text-sm text-warm-gray hover:text-charcoal"><ChevronLeft className="w-4 h-4" /> Back to Cart</Link>
                   <Button type="submit">Review Order</Button>
                 </div>
               </form>
             ) : (
-              <form onSubmit={handlePlaceOrder} className="bg-white rounded-card p-6 shadow-card">
+              <form onSubmit={handlePlaceOrder} className="bg-white rounded-card p-4 sm:p-6 shadow-card">
                 <h2 className="font-display text-xl font-semibold text-charcoal mb-6">Review & Confirm</h2>
 
                 {/* COD — the only payment method */}
@@ -259,7 +259,7 @@ export default function CheckoutPage() {
                   <p className="font-body text-xs text-green-800">You will pay <strong>{formatPrice(totals.total)}</strong> in cash when your order is delivered. No card or online payment needed.</p>
                 </div>
 
-                <div className="flex items-center justify-between">
+                <div className="flex flex-col-reverse sm:flex-row sm:items-center sm:justify-between gap-3">
                   <button type="button" onClick={() => { setStep("shipping"); window.scrollTo(0, 0); }} className="flex items-center gap-1 font-body text-sm text-warm-gray hover:text-charcoal"><ChevronLeft className="w-4 h-4" /> Back to Shipping</button>
                   <Button type="submit" disabled={isPlacing}>
                     {isPlacing ? (
@@ -274,7 +274,7 @@ export default function CheckoutPage() {
           </div>
 
           <div className="lg:col-span-1">
-            <div className="bg-white rounded-card p-6 shadow-card sticky top-24">
+            <div className="bg-white rounded-card p-4 sm:p-6 shadow-card sticky top-24">
               <h3 className="font-display text-lg font-semibold text-charcoal mb-4">Order Summary</h3>
               <div className="space-y-3 mb-4 max-h-64 overflow-auto">
                 {items.map((item) => (

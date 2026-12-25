@@ -12,7 +12,7 @@ import { ProductCard } from "@/components/sections/ProductCard";
 import { useCart } from "@/hooks/useCart";
 import { useWishlist } from "@/hooks/useWishlist";
 import { useRecentlyViewed } from "@/hooks/useRecentlyViewed";
-import { formatPrice, cn } from "@/lib/utils";
+import { formatPrice, cn, categoryLabel } from "@/lib/utils";
 import { Product } from "@/types";
 import { Heart, Truck, Shield, RotateCcw, ChevronRight, ZoomIn, X, Banknote } from "lucide-react";
 
@@ -51,13 +51,13 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
           <ChevronRight className="w-3 h-3 shrink-0" />
           <Link href="/shop/" className="hover:text-charcoal transition-colors">Shop</Link>
           <ChevronRight className="w-3 h-3 shrink-0" />
-          <Link href={`/shop/?category=${product.category}`} className="hover:text-charcoal transition-colors capitalize">{product.category.replace("-", " ")}</Link>
+          <Link href={`/shop/?category=${product.category}`} className="hover:text-charcoal transition-colors ">{categoryLabel(product.category)}</Link>
           <ChevronRight className="w-3 h-3 shrink-0" />
-          <span className="text-charcoal truncate max-w-[200px]">{product.name}</span>
+          <span className="text-charcoal truncate max-w-[130px] sm:max-w-[200px]">{product.name}</span>
         </nav>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 pb-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 pb-28 lg:pb-16">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 mb-16">
           {/* Gallery */}
           <div className="space-y-4">
@@ -76,7 +76,7 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
               <div className="flex gap-3 overflow-x-auto pb-2">
                 {product.images.map((img, i) => (
                   <button key={i} onClick={() => setSelectedImage(i)}
-                    className={cn("w-20 h-20 rounded-image overflow-hidden border-2 transition-colors shrink-0", selectedImage === i ? "border-gold" : "border-transparent hover:border-champagne")}>
+                    className={cn("w-16 h-16 sm:w-20 sm:h-20 rounded-image overflow-hidden border-2 transition-colors shrink-0", selectedImage === i ? "border-gold" : "border-transparent hover:border-champagne")}>
                     <img src={img} alt={`${product.name} view ${i + 1}`} className="w-full h-full object-cover" />
                   </button>
                 ))}
@@ -106,7 +106,7 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
               </span>
             </div>
 
-            <div className="flex items-center gap-3 mb-5">
+            <div className="flex items-center gap-3 mb-5 flex-wrap">
               {hasSale ? (
                 <>
                   <span className="font-display text-3xl font-bold text-charcoal">{formatPrice(product.salePrice!)}</span>
@@ -130,8 +130,8 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
                 </label>
                 <div className="flex items-center gap-2 flex-wrap">
                   {product.colors.map((color) => (
-                    <button key={color.name} onClick={() => setSelectedColor(color.name)}
-                      className={cn("w-9 h-9 rounded-full border-2 transition-all", selectedColor === color.name ? "border-gold scale-110 shadow-sm" : "border-champagne hover:border-gold")}
+                    <button key={color.name} aria-label={`Select colour ${color.name}`} aria-pressed={selectedColor === color.name} onClick={() => { setSelectedColor(color.name); const idx = product.colors!.findIndex((c) => c.name === color.name); if (idx >= 0 && product.images.length > 1) { const n = product.images.length; const c = product.colors!.length; const offset = n > c ? 1 : 0; const lastColour = n >= c + 2 ? n - 2 : n - 1; setSelectedImage(Math.max(0, Math.min(idx + offset, lastColour))); } }}
+                      className={cn("w-11 h-11 rounded-full border-2 transition-all shrink-0", selectedColor === color.name ? "border-gold scale-110 shadow-sm" : "border-champagne hover:border-gold")}
                       style={{ backgroundColor: color.hex }} title={color.name} />
                   ))}
                 </div>
@@ -160,7 +160,7 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
             {/* Quantity & Actions */}
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-6">
               <QuantitySelector value={quantity} onChange={setQuantity} max={Math.min(Math.max(product.stock, 1), 20)} />
-              <div className="flex items-center gap-3 w-full sm:w-auto">
+              <div className="flex items-center gap-2 sm:gap-3 w-full sm:w-auto">
                 <Button size="lg" className="flex-1 sm:flex-none" disabled={outOfStock} onClick={() => addItem(product, quantity, selectedSize, selectedColor)}>
                   {outOfStock ? "Out of Stock" : "Add to Cart"}
                 </Button>
@@ -204,7 +204,7 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
               </div>
               <div className="flex justify-between">
                 <span>Category</span>
-                <span className="text-charcoal font-medium capitalize">{product.category.replace("-", " ")}</span>
+                <span className="text-charcoal font-medium ">{categoryLabel(product.category)}</span>
               </div>
               {product.collection && (
                 <div className="flex justify-between">
@@ -236,6 +236,17 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
             </div>
           </div>
         )}
+      </div>
+
+      {/* Sticky mobile add-to-cart */}
+      <div className="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-white/95 backdrop-blur border-t border-champagne/60 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] flex items-center gap-3">
+        <div className="min-w-0">
+          <p className="font-display text-lg font-bold text-charcoal leading-none">{formatPrice(product.salePrice || product.price)}</p>
+          {selectedColor && <p className="font-body text-[11px] text-warm-gray truncate mt-1">{selectedColor}</p>}
+        </div>
+        <Button size="lg" className="flex-1 min-h-12" disabled={outOfStock} onClick={() => addItem(product, quantity, selectedSize, selectedColor)}>
+          {outOfStock ? "Out of Stock" : "Add to Cart"}
+        </Button>
       </div>
 
       {/* Zoom Modal */}

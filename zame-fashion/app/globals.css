@@ -8,6 +8,10 @@
   }
   body {
     @apply bg-cream text-charcoal;
+    overflow-x: clip;
+  }
+  img, video {
+    max-width: 100%;
   }
 }
 

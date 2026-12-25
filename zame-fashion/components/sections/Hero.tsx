@@ -12,28 +12,28 @@ export function Hero() {
       <div className="absolute bottom-0 left-0 w-72 h-72 bg-soft-lavender/30 rounded-full blur-3xl translate-y-1/3 -translate-x-1/4" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 relative">
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center min-h-[600px] lg:min-h-[700px] py-12 lg:py-0">
+        <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 items-center lg:min-h-[700px] py-8 sm:py-12 lg:py-0">
           {/* Content */}
           <div className="text-center lg:text-left order-2 lg:order-1">
-            <div className="inline-flex items-center gap-2 bg-blush/60 px-4 py-2 rounded-pill mb-6">
+            <div className="inline-flex items-center gap-2 bg-blush/60 px-3 sm:px-4 py-2 rounded-pill mb-4 sm:mb-6">
               <Sparkles className="w-4 h-4 text-gold" />
               <span className="font-body text-sm text-charcoal font-medium">Opening Discount — Limited Time</span>
             </div>
-            <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-charcoal leading-tight mb-6">
+            <h1 className="font-display text-[2rem] leading-[1.15] sm:text-5xl lg:text-6xl font-bold text-charcoal leading-tight mb-6">
               Cute Hair Accessories, Socks & Winter Caps{" "}
               <span className="text-gold">for Kids</span>
             </h1>
-            <p className="font-body text-base sm:text-lg text-warm-gray leading-relaxed mb-8 max-w-lg mx-auto lg:mx-0">
+            <p className="font-body text-base sm:text-lg text-warm-gray leading-relaxed mb-6 sm:mb-8 max-w-lg mx-auto lg:mx-0">
               Adorable hair clips, bows, headbands, crochet keychains, cosy socks and winter caps
               for little girls — delivered across Pakistan with Cash on Delivery.
             </p>
-            <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
-              <Link href="/shop/">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 justify-center lg:justify-start">
+              <Link href="/shop/" className="w-full sm:w-auto">
                 <Button size="lg" className="w-full sm:w-auto">
                   Shop Now <ArrowRight className="w-4 h-4 ml-2" />
                 </Button>
               </Link>
-              <Link href="/shop/?new=true">
+              <Link href="/shop/?new=true" className="w-full sm:w-auto">
                 <Button variant="secondary" size="lg" className="w-full sm:w-auto">
                   New Arrivals
                 </Button>
@@ -43,7 +43,7 @@ export function Hero() {
 
           {/* Image */}
           <div className="order-1 lg:order-2 relative">
-            <div className="relative aspect-square max-w-md mx-auto lg:max-w-none">
+            <div className="relative aspect-square max-w-sm sm:max-w-md mx-auto lg:max-w-none">
               <div className="absolute inset-4 bg-blush/30 rounded-card rotate-3" />
               <div className="absolute inset-4 bg-soft-lavender/20 rounded-card -rotate-2" />
               <div className="relative rounded-card overflow-hidden shadow-hover bg-white grid grid-cols-2 gap-1.5 p-1.5">
@@ -53,7 +53,7 @@ export function Hero() {
                 <img src="https://cdn.sanity.io/images/95981i5a/production/a51c7993a8076855cb811e1f9adec3d253872d73-1200x1200.jpg?w=700&q=80&fit=max" alt="Cute ribbed socks for kids" className="w-full aspect-square object-cover rounded-card" />
               </div>
               {/* Floating badge */}
-              <div className="absolute -bottom-4 -left-4 bg-white rounded-card shadow-hover px-5 py-3 flex items-center gap-3">
+              <div className="absolute bottom-2 left-2 sm:-bottom-4 sm:-left-4 bg-white rounded-card shadow-hover px-3 py-2 sm:px-5 sm:py-3 max-w-[calc(100%-1rem)] flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-soft-pink/30 flex items-center justify-center">
                   <Sparkles className="w-5 h-5 text-gold" />
                 </div>

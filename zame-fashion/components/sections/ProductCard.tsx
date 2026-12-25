@@ -46,7 +46,7 @@ export function ProductCard({ product, className }: ProductCardProps) {
               toggleItem(product);
             }}
             className={cn(
-              "absolute top-3 right-3 w-9 h-9 rounded-full flex items-center justify-center transition-all duration-200",
+              "absolute top-2 right-2 sm:top-3 sm:right-3 w-11 h-11 rounded-full flex items-center justify-center transition-all duration-200",
               inWishlist
                 ? "bg-soft-pink text-red-500"
                 : "bg-white/80 backdrop-blur-sm text-charcoal hover:bg-white"
@@ -56,13 +56,13 @@ export function ProductCard({ product, className }: ProductCardProps) {
             <Heart className={cn("w-4 h-4", inWishlist && "fill-current")} />
           </button>
           {/* Quick add */}
-          <div className="absolute bottom-0 left-0 right-0 p-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+          <div className="absolute bottom-0 left-0 right-0 p-2 sm:p-3 lg:translate-y-full lg:group-hover:translate-y-0 transition-transform duration-300">
             <button
               onClick={(e) => {
                 e.preventDefault();
                 addItem(product);
               }}
-              className="w-full bg-charcoal text-white py-2.5 rounded-input font-body text-sm font-medium flex items-center justify-center gap-2 hover:bg-charcoal/90 transition-colors"
+              className="w-full bg-charcoal/95 text-white min-h-11 py-2.5 rounded-input font-body text-sm font-medium flex items-center justify-center gap-2 hover:bg-charcoal/90 transition-colors"
             >
               <ShoppingBag className="w-4 h-4" /> Quick Add
             </button>
@@ -70,13 +70,13 @@ export function ProductCard({ product, className }: ProductCardProps) {
         </Link>
 
         {/* Info */}
-        <div className="p-4">
+        <div className="p-3 sm:p-4">
           <Link href={`/product/${product.slug}/`}>
             <h3 className="font-body text-sm font-medium text-charcoal mb-1 line-clamp-1 group-hover:text-gold transition-colors">
               {product.name}
             </h3>
           </Link>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 flex-wrap">
             {hasSale ? (
               <>
                 <span className="font-body text-sm font-semibold text-charcoal">

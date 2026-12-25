@@ -39,7 +39,7 @@ export default function AboutPage() {
         <img src="https://cdn.sanity.io/images/95981i5a/production/de301f6b91046aba6421740e4636a1b8b45ce58c-1200x1200.jpg?w=800&q=80&fit=max" alt="About Zame Fashion" className="absolute inset-0 w-full h-full object-cover opacity-40" />
         <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 py-20 lg:py-32">
           <span className="font-body text-xs font-semibold tracking-widest uppercase text-gold mb-4 block">Our Story</span>
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight max-w-2xl mb-6">
+          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight max-w-2xl mb-6">
             About ZAMÉ Fashion
           </h1>
           <p className="font-body text-lg text-white/70 max-w-xl leading-relaxed">
@@ -56,7 +56,7 @@ export default function AboutPage() {
               <div className="aspect-[4/5] rounded-card overflow-hidden shadow-card">
                 <img src="https://cdn.sanity.io/images/95981i5a/production/bf749330a4bbd1d014eea8ff8a4cae3c97dc5092-1200x900.jpg?w=800&q=80&fit=max" alt="Zame Fashion Story" className="w-full h-full object-cover" />
               </div>
-              <div className="absolute -bottom-6 -right-6 bg-gold text-white rounded-card p-6 shadow-hover">
+              <div className="absolute bottom-3 right-3 sm:-bottom-6 sm:-right-6 bg-gold text-white rounded-card p-6 shadow-hover">
                 <p className="font-display text-4xl font-bold">2024</p>
                 <p className="font-body text-sm">Founded in Lahore</p>
               </div>
@@ -69,7 +69,7 @@ export default function AboutPage() {
                   ZAMÉ Fashion was born from a simple belief: cute little accessories make little girls smile. Founded in Lahore, we curate hair clips, bows, headbands, crochet keychains, socks and winter caps for kids across Pakistan.
                 </p>
                 <p className="font-body text-warm-gray leading-relaxed">
-                  What started as a passion project has grown into a store parents trust for cute, quality kids&apos; accessories — with Cash on Delivery and delivery across Pakistan (Rs 250, free on orders of Rs 2,000 or more).
+                  What started as a passion project has grown into a small store for cute, quality kids&apos; accessories — with Cash on Delivery and delivery across Pakistan (Rs 250, free on orders of Rs 2,000 or more).
                 </p>
                 <p className="font-body text-warm-gray leading-relaxed">
                   Every piece is thoughtfully selected for its quality and design, and photographed in its real colours — from handmade crochet keychains to polka dot bows and cosy winter caps.

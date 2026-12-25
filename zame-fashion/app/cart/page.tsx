@@ -32,13 +32,13 @@ export default function CartPage() {
     <div className="min-h-screen bg-cream py-8 lg:py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <h1 className="font-display text-3xl font-semibold text-charcoal mb-8">Shopping Cart</h1>
-        <div className="grid lg:grid-cols-3 gap-8">
+        <div className="grid lg:grid-cols-3 gap-6 lg:gap-8">
           <div className="lg:col-span-2 space-y-4">
             {items.map((item) => {
               const price = item.product.salePrice || item.product.price;
               return (
-                <div key={`${item.product.id}-${item.selectedColor}-${item.selectedSize}`} className="bg-white rounded-card p-4 sm:p-5 shadow-card flex gap-4">
-                  <Link href={`/product/${item.product.slug}/`} className="w-24 h-24 sm:w-28 sm:h-28 rounded-image overflow-hidden bg-cream shrink-0">
+                <div key={`${item.product.id}-${item.selectedColor}-${item.selectedSize}`} className="bg-white rounded-card p-3 sm:p-5 shadow-card flex gap-3 sm:gap-4">
+                  <Link href={`/product/${item.product.slug}/`} className="w-20 h-20 sm:w-28 sm:h-28 rounded-image overflow-hidden bg-cream shrink-0">
                     <img src={item.product.images[0]} alt={item.product.name} className="w-full h-full object-cover" />
                   </Link>
                   <div className="flex-1 min-w-0">
@@ -66,7 +66,7 @@ export default function CartPage() {
           </div>
 
           <div className="lg:col-span-1">
-            <div className="bg-white rounded-card p-6 shadow-card sticky top-24">
+            <div className="bg-white rounded-card p-4 sm:p-6 shadow-card lg:sticky lg:top-24">
               <h2 className="font-display text-lg font-semibold text-charcoal mb-5">Order Summary</h2>
               <div className="space-y-3 mb-5">
                 <div className="flex justify-between font-body text-sm"><span className="text-warm-gray">Subtotal</span><span className="text-charcoal">{formatPrice(subtotal)}</span></div>

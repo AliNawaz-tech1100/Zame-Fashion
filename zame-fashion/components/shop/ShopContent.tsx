@@ -6,7 +6,7 @@ import { ProductCard } from "@/components/sections/ProductCard";
 import { Button } from "@/components/ui/Button";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { SlidersHorizontal, X, ChevronDown, SearchX } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn, categoryLabel } from "@/lib/utils";
 import { Category, Product } from "@/types";
 
 const sortOptions = [
@@ -38,7 +38,7 @@ export function ShopContent({
   saleParam,
   bestsellerParam,
 }: ShopContentProps) {
-  const [selectedCategory, setSelectedCategory] = useState(categoryParam || "all");
+  const [selectedCategory, setSelectedCategory] = useState(categoryParam === "hair-clips" ? "cute-kids-hair-clips" : categoryParam || "all");
   const [sortBy, setSortBy] = useState("newest");
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
   const [priceRange, setPriceRange] = useState<[number, number]>([0, 2000]);
@@ -94,7 +94,7 @@ export function ShopContent({
           <p className="font-body text-warm-gray">{filteredProducts.length} {filteredProducts.length === 1 ? "product" : "products"} found</p>
         </div>
 
-        <div className="flex flex-col lg:flex-row gap-8">
+        <div className="flex flex-col lg:flex-row gap-6 lg:gap-8">
           <aside className={cn("lg:w-64 shrink-0", mobileFiltersOpen ? "block" : "hidden lg:block")}>
             <div className="bg-white rounded-card p-5 shadow-card space-y-6">
               <div className="flex items-center justify-between lg:hidden">
@@ -106,9 +106,9 @@ export function ShopContent({
                 <div className="space-y-2">
                   {allCategories.map((cat) => (
                     <button key={cat} onClick={() => setSelectedCategory(cat)}
-                      className={cn("block w-full text-left font-body text-sm py-1.5 px-3 rounded-lg transition-colors",
+                      className={cn("flex min-h-11 items-center w-full text-left font-body text-sm py-1.5 px-3 rounded-lg transition-colors",
                         selectedCategory === cat ? "bg-gold/10 text-gold font-medium" : "text-warm-gray hover:text-charcoal hover:bg-cream")}>
-                      {cat === "all" ? "All Products" : cat.replace("-", " ").replace(/\b\w/g, (l) => l.toUpperCase())}
+                      {cat === "all" ? "All Products" : categoryLabel(cat)}
                     </button>
                   ))}
                 </div>
@@ -131,17 +131,17 @@ export function ShopContent({
             </div>
           </aside>
 
-          <div className="flex-1">
+          <div className="flex-1 min-w-0">
             <div className="flex items-center justify-between mb-6">
               <button onClick={() => setMobileFiltersOpen(!mobileFiltersOpen)}
-                className="lg:hidden flex items-center gap-2 px-4 py-2 bg-white rounded-input shadow-card font-body text-sm">
+                className="lg:hidden flex min-h-11 items-center gap-2 px-4 py-2 bg-white rounded-input shadow-card font-body text-sm">
                 <SlidersHorizontal className="w-4 h-4" /> Filters {activeFiltersCount > 0 && `(${activeFiltersCount})`}
               </button>
               <div className="flex items-center gap-2 ml-auto">
                 <span className="font-body text-sm text-warm-gray hidden sm:inline">Sort by:</span>
                 <div className="relative">
                   <select value={sortBy} onChange={(e) => setSortBy(e.target.value)}
-                    className="appearance-none bg-white border border-champagne rounded-input pl-4 pr-10 py-2 font-body text-sm focus:outline-none focus:border-gold cursor-pointer">
+                    className="appearance-none bg-white border border-champagne rounded-input pl-3 sm:pl-4 pr-9 sm:pr-10 min-h-11 py-2 max-w-[11rem] sm:max-w-none font-body text-sm focus:outline-none focus:border-gold cursor-pointer">
                     {sortOptions.map((opt) => (<option key={opt.value} value={opt.value}>{opt.label}</option>))}
                   </select>
                   <ChevronDown className="w-4 h-4 text-warm-gray absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" />
@@ -150,7 +150,7 @@ export function ShopContent({
             </div>
 
             {filteredProducts.length > 0 ? (
-              <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
+              <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 lg:gap-6">
                 {filteredProducts.map((product) => (<ProductCard key={product.id} product={product} />))}
               </div>
             ) : (
