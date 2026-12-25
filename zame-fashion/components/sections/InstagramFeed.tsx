@@ -7,7 +7,7 @@ const instaPosts = [
   { image: "https://cdn.sanity.io/images/95981i5a/production/17adc19495be944343765ef5273a5d407c493559-900x1200.jpg?w=800&q=80&fit=max", alt: "Polka dot bow hair clips for girls" },
   { image: "https://cdn.sanity.io/images/95981i5a/production/bf749330a4bbd1d014eea8ff8a4cae3c97dc5092-1200x900.jpg?w=800&q=80&fit=max", alt: "Handmade crochet flower bouquet keychain" },
   { image: "https://cdn.sanity.io/images/95981i5a/production/81b24aefdf928834adce6295007106ed486d12d1-1200x1200.jpg?w=800&q=80&fit=max", alt: "Reindeer antler winter cap for kids" },
-  { image: "https://cdn.sanity.io/images/95981i5a/production/ab0dfe4f6922b5c5d956be88183f6334387a231e-1000x1200.jpg?w=800&q=80&fit=max", alt: "Cute ribbed socks for kids" },
+  { image: "https://cdn.sanity.io/images/95981i5a/production/ab0dfe4f6922b5c5d956be88183f6334387a231e-1000x1200.jpg?rect=40,170,560,980&w=800&q=80&fit=max", alt: "Cute ribbed socks for kids" },
   { image: "https://cdn.sanity.io/images/95981i5a/production/7dddd109f74e4d1d0ab505dacb26db69381e2789-1200x960.jpg?w=800&q=80&fit=max", alt: "Pastel tulip bow hair clips for girls" },
 ];
 

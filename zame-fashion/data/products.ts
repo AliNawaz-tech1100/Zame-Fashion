@@ -11,7 +11,7 @@ export const collections: Collection[] = [
   { id: "cat2", name: "Hair Bows", slug: "hair-bows", image: "https://cdn.sanity.io/images/95981i5a/production/17adc19495be944343765ef5273a5d407c493559-900x1200.jpg?w=800&q=80&fit=max", description: "Polka dot, tulip & large tail bows", productCount: 3 },
   { id: "cat3", name: "Headbands", slug: "headbands", image: "https://cdn.sanity.io/images/95981i5a/production/63d7101ba6088a34d6939e71ca9ff62e017fa99e-1200x960.jpg?w=800&q=80&fit=max", description: "Organza flower headbands in pretty colours", productCount: 1 },
   { id: "cat4", name: "Keychains", slug: "keychains", image: "https://cdn.sanity.io/images/95981i5a/production/bf749330a4bbd1d014eea8ff8a4cae3c97dc5092-1200x900.jpg?w=800&q=80&fit=max", description: "Handmade crochet flower keychains", productCount: 2 },
-  { id: "cat5", name: "Kids Socks", slug: "kids-socks", image: "https://cdn.sanity.io/images/95981i5a/production/ab0dfe4f6922b5c5d956be88183f6334387a231e-1000x1200.jpg?w=800&q=80&fit=max", description: "Soft ribbed socks with cute designs", productCount: 2 },
+  { id: "cat5", name: "Kids Socks", slug: "kids-socks", image: "https://cdn.sanity.io/images/95981i5a/production/ab0dfe4f6922b5c5d956be88183f6334387a231e-1000x1200.jpg?rect=40,170,560,980&w=800&q=80&fit=max", description: "Soft ribbed socks with cute designs", productCount: 2 },
   { id: "cat6", name: "Winter Caps", slug: "winter-caps", image: "https://cdn.sanity.io/images/95981i5a/production/81b24aefdf928834adce6295007106ed486d12d1-1200x1200.jpg?w=800&q=80&fit=max", description: "Cosy reindeer & duck caps for kids", productCount: 2 },
 ];
 
@@ -43,8 +43,8 @@ export const promoBanners: PromoBannerData[] = [
   },
   {
     id: "pb3",
-    desktopImage: "https://cdn.sanity.io/images/95981i5a/production/ab0dfe4f6922b5c5d956be88183f6334387a231e-1000x1200.jpg?w=800&q=80&fit=max",
-    mobileImage: "https://cdn.sanity.io/images/95981i5a/production/ab0dfe4f6922b5c5d956be88183f6334387a231e-1000x1200.jpg?w=800&q=80&fit=max",
+    desktopImage: "https://cdn.sanity.io/images/95981i5a/production/ab0dfe4f6922b5c5d956be88183f6334387a231e-1000x1200.jpg?rect=40,170,560,980&w=800&q=80&fit=max",
+    mobileImage: "https://cdn.sanity.io/images/95981i5a/production/ab0dfe4f6922b5c5d956be88183f6334387a231e-1000x1200.jpg?rect=40,170,560,980&w=800&q=80&fit=max",
     heading: "Cosy Kids Socks",
     description: "Rs 699 per pair · Bow, bunny & flower designs, ages 1–3 years.",
     cta: "Shop Kids Socks",
