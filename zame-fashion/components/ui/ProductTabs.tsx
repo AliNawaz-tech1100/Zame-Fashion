@@ -96,7 +96,7 @@ export function ProductTabs({ product }: ProductTabsProps) {
               </div>
               <div className="bg-white rounded-input p-4">
                 <p className="font-body text-xs font-semibold text-charcoal uppercase tracking-wider mb-1">Free Shipping</p>
-                <p className="font-body text-sm text-warm-gray">On orders over PKR 2,000</p>
+                <p className="font-body text-sm text-warm-gray">Delivery Rs 250 · free on orders of PKR 2,000 or more</p>
               </div>
               <div className="bg-white rounded-input p-4">
                 <p className="font-body text-xs font-semibold text-charcoal uppercase tracking-wider mb-1">COD</p>

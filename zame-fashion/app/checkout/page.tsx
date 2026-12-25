@@ -299,7 +299,7 @@ export default function CheckoutPage() {
                 <div className="flex justify-between font-display text-lg font-bold pt-2 border-t border-champagne"><span>Total</span><span>{formatPrice(totals.total)}</span></div>
               </div>
               <div className="mt-4 flex items-center gap-2 text-warm-gray"><Banknote className="w-4 h-4" /><span className="font-body text-xs">Cash on Delivery</span></div>
-              <div className="mt-2 flex items-center gap-2 text-warm-gray"><Truck className="w-4 h-4" /><span className="font-body text-xs">Free delivery over PKR 2,000</span></div>
+              <div className="mt-2 flex items-center gap-2 text-warm-gray"><Truck className="w-4 h-4" /><span className="font-body text-xs">Delivery Rs 250 · free on orders of PKR 2,000 or more</span></div>
             </div>
           </div>
         </div>

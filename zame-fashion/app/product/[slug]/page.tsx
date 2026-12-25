@@ -14,13 +14,14 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const product = await getProductBySlug(params.slug);
   if (!product) notFound();
 
-  const description = product.shortDescription || product.description.slice(0, 160);
+  const description = product.metaDescription || product.shortDescription || product.description.slice(0, 160);
+  const title = product.seoTitle || product.name;
   return {
-    title: product.name,
+    title: { absolute: title },
     description,
     keywords: product.tags,
     openGraph: {
-      title: product.name,
+      title,
       description,
       images: product.images.slice(0, 1),
       type: "website",

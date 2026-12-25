@@ -8,7 +8,6 @@ import { CollectionsGrid } from "@/components/sections/CollectionsGrid";
 import { BrandStory } from "@/components/sections/BrandStory";
 import { WhyZame } from "@/components/sections/WhyZame";
 import { InstagramFeed } from "@/components/sections/InstagramFeed";
-import { Reviews } from "@/components/sections/Reviews";
 import { Newsletter } from "@/components/sections/Newsletter";
 
 export default function HomePage() {
@@ -24,7 +23,6 @@ export default function HomePage() {
       <BrandStory />
       <WhyZame />
       <InstagramFeed />
-      <Reviews />
       <Newsletter />
     </>
   );

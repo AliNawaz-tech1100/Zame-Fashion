@@ -178,7 +178,7 @@ export function ProductDetails({ product, related }: ProductDetailsProps) {
             <div className="bg-cream rounded-card p-4 mb-6 space-y-2">
               <div className="flex items-center gap-2 font-body text-xs text-warm-gray">
                 <Truck className="w-4 h-4 text-gold shrink-0" />
-                <span>Free shipping on orders over <strong className="text-charcoal">PKR 2,000</strong>. Delivery in 3–5 days.</span>
+                <span>Delivery <strong className="text-charcoal">Rs 250</strong> · free on orders of <strong className="text-charcoal">PKR 2,000 or more</strong> · COD available. Delivery in 3–5 days.</span>
               </div>
               <div className="flex items-center gap-2 font-body text-xs text-warm-gray">
                 <Banknote className="w-4 h-4 text-gold shrink-0" />

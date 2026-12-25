@@ -10,21 +10,21 @@ export function CollectionsGrid() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-12">
           <span className="font-body text-xs font-semibold tracking-widest uppercase text-gold mb-3 block">
-            Curated For You
+            Shop by Category
           </span>
           <h2 className="font-display text-3xl sm:text-4xl font-semibold text-charcoal mb-3">
-            Shop by Collection
+            Kids&apos; Categories
           </h2>
           <p className="font-body text-warm-gray max-w-md mx-auto">
-            Discover our carefully curated collections, each designed to bring out your unique style
+            Hair clips, bows, headbands, keychains, socks and winter caps for little girls
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
           {collections.map((col) => (
             <Link
               key={col.id}
-              href={`/shop/?collection=${col.slug}`}
+              href={`/shop/?category=${col.slug}`}
               className="group relative aspect-[3/4] rounded-card overflow-hidden bg-cream"
             >
               <img

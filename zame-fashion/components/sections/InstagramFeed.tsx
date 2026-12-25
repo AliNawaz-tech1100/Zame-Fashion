@@ -1,14 +1,14 @@
 "use client";
 
-import { Instagram, Heart, MessageCircle } from "lucide-react";
+import { Instagram } from "lucide-react";
 
 const instaPosts = [
-  { image: "https://images.unsplash.com/photo-1596464716127-f2a82984de30?w=400&q=80", likes: 124, comments: 8 },
-  { image: "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=400&q=80", likes: 89, comments: 5 },
-  { image: "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&q=80", likes: 156, comments: 12 },
-  { image: "https://images.unsplash.com/photo-1582142839970-2b9e04b60f65?w=400&q=80", likes: 203, comments: 15 },
-  { image: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=400&q=80", likes: 97, comments: 6 },
-  { image: "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=400&q=80", likes: 178, comments: 10 },
+  { image: "https://cdn.sanity.io/images/95981i5a/production/bdaaa812482c641f728e548e5b50c34dc60897cc-900x1200.jpg?w=800&q=80&fit=max", alt: "Rainbow cloud hair clips for girls" },
+  { image: "https://cdn.sanity.io/images/95981i5a/production/17adc19495be944343765ef5273a5d407c493559-900x1200.jpg?w=800&q=80&fit=max", alt: "Polka dot bow hair clips for girls" },
+  { image: "https://cdn.sanity.io/images/95981i5a/production/bf749330a4bbd1d014eea8ff8a4cae3c97dc5092-1200x900.jpg?w=800&q=80&fit=max", alt: "Handmade crochet flower bouquet keychain" },
+  { image: "https://cdn.sanity.io/images/95981i5a/production/81b24aefdf928834adce6295007106ed486d12d1-1200x1200.jpg?w=800&q=80&fit=max", alt: "Reindeer antler winter cap for kids" },
+  { image: "https://cdn.sanity.io/images/95981i5a/production/a51c7993a8076855cb811e1f9adec3d253872d73-1200x1200.jpg?w=800&q=80&fit=max", alt: "Cute ribbed socks for kids" },
+  { image: "https://cdn.sanity.io/images/95981i5a/production/7dddd109f74e4d1d0ab505dacb26db69381e2789-1200x960.jpg?w=800&q=80&fit=max", alt: "Pastel tulip bow hair clips for girls" },
 ];
 
 export function InstagramFeed() {
@@ -24,7 +24,7 @@ export function InstagramFeed() {
             Follow Us on Instagram
           </h2>
           <p className="font-body text-warm-gray max-w-md mx-auto">
-            Discover our latest looks, collections and inspirations. Tag us to be featured.
+            See our latest kids&apos; accessories, offers and new arrivals.
           </p>
         </div>
 
@@ -39,19 +39,9 @@ export function InstagramFeed() {
             >
               <img
                 src={post.image}
-                alt={`Instagram post ${i + 1}`}
+                alt={post.alt}
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
               />
-              <div className="absolute inset-0 bg-charcoal/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
-                <div className="flex items-center gap-1 text-white">
-                  <Heart className="w-4 h-4 fill-current" />
-                  <span className="font-body text-sm font-medium">{post.likes}</span>
-                </div>
-                <div className="flex items-center gap-1 text-white">
-                  <MessageCircle className="w-4 h-4 fill-current" />
-                  <span className="font-body text-sm font-medium">{post.comments}</span>
-                </div>
-              </div>
             </a>
           ))}
         </div>

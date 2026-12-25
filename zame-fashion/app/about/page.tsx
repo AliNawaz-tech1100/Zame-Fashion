@@ -4,7 +4,7 @@ import { ArrowRight, Gem, Heart, Sparkles, Users } from "lucide-react";
 
 export const metadata = {
   title: "About ZAMÉ Fashion | Our Story & Philosophy",
-  description: "Discover the story behind ZAMÉ Fashion — a Lahore-based brand curating premium imported accessories for the modern woman.",
+  description: "Discover the story behind ZAMÉ Fashion — a Lahore-based kids' accessories store — hair clips, bows, headbands, socks and winter caps for little girls.",
 };
 
 const values = [
@@ -21,12 +21,12 @@ const values = [
   {
     icon: Heart,
     title: "Made with Care",
-    description: "From handmade crochet keychains to pearl-embellished headbands, every item in our collection is crafted with attention to detail and a genuine love for beautiful things.",
+    description: "From handmade crochet keychains to organza flower headbands, every item is chosen with care for little girls.",
   },
   {
     icon: Users,
     title: "Community Driven",
-    description: "ZAMÉ Fashion exists because of you — our community of style-loving women. Your feedback, your photos, and your support shape everything we do.",
+    description: "ZAMÉ Fashion exists for parents who love cute, quality pieces for their little girls. Your feedback and support shape everything we do.",
   },
 ];
 
@@ -36,14 +36,14 @@ export default function AboutPage() {
       {/* Hero */}
       <section className="relative bg-charcoal overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-charcoal via-charcoal/90 to-transparent z-10" />
-        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1600&q=80" alt="About Zame Fashion" className="absolute inset-0 w-full h-full object-cover opacity-40" />
+        <img src="https://cdn.sanity.io/images/95981i5a/production/de301f6b91046aba6421740e4636a1b8b45ce58c-1200x1200.jpg?w=800&q=80&fit=max" alt="About Zame Fashion" className="absolute inset-0 w-full h-full object-cover opacity-40" />
         <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 py-20 lg:py-32">
           <span className="font-body text-xs font-semibold tracking-widest uppercase text-gold mb-4 block">Our Story</span>
           <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight max-w-2xl mb-6">
             About ZAMÉ Fashion
           </h1>
           <p className="font-body text-lg text-white/70 max-w-xl leading-relaxed">
-            Fashion that reflects who you are. Born in Lahore, made for women who believe the details matter.
+            Cute little things for little girls. Born in Lahore, made with love.
           </p>
         </div>
       </section>
@@ -54,7 +54,7 @@ export default function AboutPage() {
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
             <div className="relative">
               <div className="aspect-[4/5] rounded-card overflow-hidden shadow-card">
-                <img src="https://images.unsplash.com/photo-1582142839970-2b9e04b60f65?w=800&q=80" alt="Zame Fashion Story" className="w-full h-full object-cover" />
+                <img src="https://cdn.sanity.io/images/95981i5a/production/bf749330a4bbd1d014eea8ff8a4cae3c97dc5092-1200x900.jpg?w=800&q=80&fit=max" alt="Zame Fashion Story" className="w-full h-full object-cover" />
               </div>
               <div className="absolute -bottom-6 -right-6 bg-gold text-white rounded-card p-6 shadow-hover">
                 <p className="font-display text-4xl font-bold">2024</p>
@@ -66,13 +66,13 @@ export default function AboutPage() {
               <h2 className="font-display text-3xl sm:text-4xl font-semibold text-charcoal mb-6">Our Story</h2>
               <div className="space-y-4">
                 <p className="font-body text-warm-gray leading-relaxed">
-                  ZAMÉ Fashion was born from a simple belief: that the right accessory can transform not just your look, but how you feel. Founded in Lahore, we set out to curate a collection of premium imported accessories that bring joy, confidence, and a touch of elegance to everyday moments.
+                  ZAMÉ Fashion was born from a simple belief: cute little accessories make little girls smile. Founded in Lahore, we curate hair clips, bows, headbands, crochet keychains, socks and winter caps for kids across Pakistan.
                 </p>
                 <p className="font-body text-warm-gray leading-relaxed">
-                  What started as a passion project — sourcing beautiful hair clips, bows, and keychains from artisans around the world — has grown into a community of women who believe that style is personal and details matter.
+                  What started as a passion project has grown into a store parents trust for cute, quality kids&apos; accessories — with Cash on Delivery and delivery across Pakistan (Rs 250, free on orders of Rs 2,000 or more).
                 </p>
                 <p className="font-body text-warm-gray leading-relaxed">
-                  Every piece in our collection is thoughtfully selected for its quality, design, and ability to make you smile. From handmade crochet keychains to pearl-embellished headbands, we believe in accessories that tell a story — your story.
+                  Every piece is thoughtfully selected for its quality and design, and photographed in its real colours — from handmade crochet keychains to polka dot bows and cosy winter caps.
                 </p>
               </div>
             </div>
@@ -116,16 +116,16 @@ export default function AboutPage() {
                   We work directly with trusted artisans and suppliers to bring you pieces that are both beautiful and built to last. Our commitment to quality means you can shop with confidence, knowing that every ZAMÉ Fashion piece has been chosen with care.
                 </p>
                 <p className="font-body text-warm-gray leading-relaxed">
-                  From the softness of our satin bows to the precision of our pearl placements, we obsess over the details so you don&apos;t have to. Every product undergoes a quality check before it reaches your hands.
+                  From soft organza bows to fluffy winter caps, we check every product before dispatch so it reaches you just as pictured.
                 </p>
                 <p className="font-body text-warm-gray leading-relaxed">
-                  We source materials responsibly and prioritize durability. Our crochet pieces use 100% imported cotton yarn. Our metal hardware is rust-resistant and hair-friendly. Because accessories should last, not just look good on day one.
+                  We prioritise comfort and durability for kids — soft fabrics, gentle clips and cosy knits that little ones can wear all day.
                 </p>
               </div>
             </div>
             <div className="order-1 lg:order-2 relative">
               <div className="aspect-square rounded-card overflow-hidden shadow-card">
-                <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=800&q=80" alt="Craftsmanship" className="w-full h-full object-cover" />
+                <img src="https://cdn.sanity.io/images/95981i5a/production/bf749330a4bbd1d014eea8ff8a4cae3c97dc5092-1200x900.jpg?w=800&q=80&fit=max" alt="Craftsmanship" className="w-full h-full object-cover" />
               </div>
             </div>
           </div>
@@ -140,7 +140,7 @@ export default function AboutPage() {
             Discover the Collection
           </h2>
           <p className="font-body text-white/60 max-w-md mx-auto mb-8">
-            Explore our curated selection of premium imported accessories designed for the modern woman.
+            Explore cute hair accessories, socks and winter caps for kids.
           </p>
           <Link href="/shop/">
             <Button size="lg" className="bg-gold hover:bg-gold-dark text-white">

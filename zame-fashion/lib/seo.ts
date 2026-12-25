@@ -28,7 +28,7 @@ export function generateProductMetadata(product: {
 
 export const siteConfig = {
   name: "ZAMÉ Fashion",
-  description: "Premium imported fashion accessories — hair clips, bows, keychains & more. Shop cute, pastel, feminine accessories online in Pakistan.",
+  description: "Kids hair accessories, socks and winter caps online in Pakistan — cute hair clips, bows, headbands and crochet keychains. COD available, delivery Rs 250, free on orders of Rs 2,000 or more.",
   url: "https://zamefashion.com",
   instagram: "@zame_fashion",
 };

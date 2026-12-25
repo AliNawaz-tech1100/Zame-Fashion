@@ -119,6 +119,8 @@ export function mapSanityProduct(doc: SanityProductDoc): Product {
     modelInfo: doc.modelInfo,
     rating: doc.rating ?? 0,
     reviewCount: doc.reviewCount ?? 0,
+    seoTitle: doc.seo?.seoTitle,
+    metaDescription: doc.seo?.metaDescription,
     featured: doc.featured ?? false,
     newArrival: doc.newArrival ?? false,
     bestSeller: doc.bestSeller ?? false,

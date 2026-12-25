@@ -250,7 +250,7 @@ export const termsSections: LegalSection[] = [
     "blocks": [
       {
         "type": "paragraph",
-        "text": "ZAMÉ Fashion is an online store offering premium imported women's and girls' accessories, including hair clips, bows, headbands, hair ties, and keychains, delivered across Pakistan."
+        "text": "ZAMÉ Fashion is an online store offering kids' accessories — hair clips, bows, headbands, crochet keychains, socks and winter caps — delivered across Pakistan. Delivery is Rs 250, free on orders of Rs 2,000 or more, with Cash on Delivery available."
       }
     ]
   },
@@ -314,7 +314,7 @@ export const termsSections: LegalSection[] = [
         "ordered": false,
         "items": [
           "We deliver across Pakistan through trusted courier partners.",
-          "Free delivery on orders over PKR 2,000. For orders under PKR 2,000, a delivery charge shown at checkout (or confirmed with your order) applies.",
+          "Delivery is Rs 250, free on orders of PKR 2,000 or more. Cash on Delivery is available nationwide.",
           "Estimated delivery times are guides, not guarantees. Delays can occur due to weather, courier operations, public holidays, or circumstances beyond our control.",
           "Risk in the products passes to you on delivery. Please provide a safe delivery location; we are not liable for parcels lost after confirmed delivery to the address provided."
         ]
@@ -527,7 +527,7 @@ export const disclaimerSections: LegalSection[] = [
     "blocks": [
       {
         "type": "paragraph",
-        "text": "We aim for accurate product photos and descriptions, but colours can appear differently on different screens, and handmade items (including crochet pieces) can have small, natural variations — that is part of their character. Stock is limited for imported items; a product shown on the site may sell out. The product page price and availability at the time you order is what applies."
+        "text": "We aim for accurate product photos and descriptions, but colours can appear differently on different screens, and handmade items (including crochet pieces) can have small, natural variations — that is part of their character. Stock is limited; a product shown on the site may sell out. The product page price and availability at the time you order is what applies."
       }
     ]
   },
@@ -554,7 +554,7 @@ export const disclaimerSections: LegalSection[] = [
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Testimonials shown on this site reflect the experiences of individual customers. They are genuine in spirit but are not a guarantee that every customer will have the identical experience."
+        "text": "Reviews shown on this site are from real customers. Individual experiences may vary."
       }
     ]
   },

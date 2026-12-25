@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
-// @ts-ignore: Next.js handles this side-effect stylesheet import.
 import "./globals.css";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Header } from "@/components/layout/Header";
@@ -56,31 +55,32 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://zamefashion.com"),
   title: {
-    default: "ZAMÉ Fashion | Premium Imported Accessories",
+    default: "Kids Hair Accessories, Socks & Winter Caps | ZAMÉ Pakistan",
     template: "%s | ZAMÉ Fashion",
   },
   description:
-    "Shop cute, pastel, feminine fashion accessories online in Pakistan. Hair clips, bows, keychains & more. 100% Imported. Launch Sale 50% Off!",
-  keywords: ["fashion accessories", "hair clips", "bows", "keychains", "Pakistan", "cute accessories", "pastel", "Zame Fashion"],
+    "Shop cute kids hair clips, bows, headbands, crochet keychains, socks and winter caps online in Pakistan. COD available, delivery Rs 250, free on orders of Rs 2,000 or more.",
+  keywords: ["kids hair clips pakistan", "hair bows for girls", "kids socks", "winter caps for kids", "crochet keychain", "ZAMÉ Fashion"],
   icons: {
     icon: "/Logo.png",
     shortcut: "/Logo.png",
     apple: "/Logo.png",
   },
   openGraph: {
-    title: "ZAMÉ Fashion | Premium Imported Accessories",
-    description: "Shop cute, pastel, feminine fashion accessories online in Pakistan.",
+    title: "Kids Hair Accessories, Socks & Winter Caps | ZAMÉ Pakistan",
+    description: "Shop cute kids hair clips, bows, headbands, crochet keychains, socks and winter caps online in Pakistan. COD available.",
     type: "website",
     locale: "en_PK",
     siteName: "ZAMÉ Fashion",
-    images: ["/Logo.png"],
+    images: ["https://cdn.sanity.io/images/95981i5a/production/9e1d7db4e88bb1194877f61d4867c61582f6a5a4-1200x1200.jpg?w=1200&q=80&fit=max"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "ZAMÉ Fashion | Premium Imported Accessories",
-    description: "Shop cute, pastel, feminine fashion accessories online in Pakistan.",
-    images: ["/Logo.png"],
+    title: "Kids Hair Accessories, Socks & Winter Caps | ZAMÉ Pakistan",
+    description: "Shop cute kids hair clips, bows, headbands, crochet keychains, socks and winter caps online in Pakistan. COD available.",
+    images: ["https://cdn.sanity.io/images/95981i5a/production/9e1d7db4e88bb1194877f61d4867c61582f6a5a4-1200x1200.jpg?w=1200&q=80&fit=max"],
   },
   robots: {
     index: true,
@@ -92,12 +92,6 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
       "max-snippet": -1,
     },
-  },
-  alternates: {
-    canonical: "/",
-  },
-  verification: {
-    google: "your-google-verification-code",
   },
 };
 

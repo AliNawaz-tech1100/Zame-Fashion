@@ -16,14 +16,14 @@ export function BrandStory() {
             <div className="relative aspect-[4/5] rounded-card overflow-hidden shadow-card">
               <img
                 src={brandStory.image}
-                alt="About Zame Fashion"
+                alt="Organza flower headbands for girls at ZAMÉ Fashion"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-charcoal/30 to-transparent" />
             </div>
             <div className="absolute -bottom-6 -right-6 lg:-right-10 bg-gold text-white rounded-card p-6 shadow-hover max-w-[200px]">
-              <p className="font-display text-3xl font-bold">100%</p>
-              <p className="font-body text-sm">Imported Accessories</p>
+              <p className="font-display text-3xl font-bold">COD</p>
+              <p className="font-body text-sm">Delivery Rs 250 · Free Rs 2,000+</p>
             </div>
           </div>
 

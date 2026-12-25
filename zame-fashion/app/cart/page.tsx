@@ -6,12 +6,13 @@ import { Button } from "@/components/ui/Button";
 import { QuantitySelector } from "@/components/ui/QuantitySelector";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { formatPrice, cn } from "@/lib/utils";
+import { getDeliveryCharge } from "@/lib/pricing";
 import { Trash2, ShoppingBag, ArrowRight, Truck } from "lucide-react";
 
 export default function CartPage() {
   const { items, removeItem, updateQuantity, getSubtotal, clearCart } = useCart();
   const subtotal = getSubtotal();
-  const shipping = subtotal > 2000 ? 0 : 250;
+  const shipping = getDeliveryCharge(subtotal);
   const total = subtotal + shipping;
 
   if (items.length === 0) {
@@ -70,7 +71,7 @@ export default function CartPage() {
               <div className="space-y-3 mb-5">
                 <div className="flex justify-between font-body text-sm"><span className="text-warm-gray">Subtotal</span><span className="text-charcoal">{formatPrice(subtotal)}</span></div>
                 <div className="flex justify-between font-body text-sm"><span className="text-warm-gray">Shipping</span><span className={cn("text-charcoal", shipping === 0 && "text-green-600")}>{shipping === 0 ? "Free" : formatPrice(shipping)}</span></div>
-                {shipping > 0 && <p className="font-body text-xs text-warm-gray flex items-center gap-1"><Truck className="w-3 h-3" /> Free shipping on orders over PKR 2,000</p>}
+                {shipping > 0 && <p className="font-body text-xs text-warm-gray flex items-center gap-1"><Truck className="w-3 h-3" /> Delivery Rs 250 · free on orders of PKR 2,000 or more</p>}
                 <div className="border-t border-champagne pt-3 flex justify-between"><span className="font-body text-base font-semibold text-charcoal">Total</span><span className="font-display text-xl font-bold text-charcoal">{formatPrice(total)}</span></div>
               </div>
               <Link href="/checkout/"><Button size="lg" className="w-full mb-3">Proceed to Checkout <ArrowRight className="w-4 h-4 ml-2" /></Button></Link>

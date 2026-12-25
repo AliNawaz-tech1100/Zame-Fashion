@@ -25,14 +25,13 @@ export function Newsletter() {
             Stay in the Loop
           </h2>
           <p className="font-body text-warm-gray mb-8">
-            Be the first to discover new collections, exclusive offers and Zame Fashion updates.
-            Subscribers get 10% off their first order.
+            Be the first to discover new kids&apos; accessories, offers and ZAMÉ Fashion updates.
           </p>
 
           {submitted ? (
             <div className="flex items-center justify-center gap-2 bg-soft-mint/30 text-charcoal py-4 px-6 rounded-card">
               <Check className="w-5 h-5 text-green-600" />
-              <span className="font-body text-sm font-medium">You&apos;re in! Check your inbox for a welcome gift 🎀</span>
+              <span className="font-body text-sm font-medium">You&apos;re in! Welcome to ZAMÉ Fashion 🎀</span>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">

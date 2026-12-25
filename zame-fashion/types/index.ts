@@ -48,6 +48,8 @@ export interface Product {
   modelInfo?: string;
   rating: number;
   reviewCount: number;
+  seoTitle?: string;
+  metaDescription?: string;
   reviews?: ProductReview[];
   featured: boolean;
   newArrival: boolean;

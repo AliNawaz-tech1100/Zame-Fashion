@@ -13,8 +13,11 @@ const navLinks = [
   { href: "/", label: "Home" },
   { href: "/shop/", label: "Shop" },
   { href: "/shop/?category=hair-clips", label: "Hair Clips" },
-  { href: "/shop/?category=bows", label: "Bows" },
+  { href: "/shop/?category=hair-bows", label: "Hair Bows" },
+  { href: "/shop/?category=headbands", label: "Headbands" },
   { href: "/shop/?category=keychains", label: "Keychains" },
+  { href: "/shop/?category=kids-socks", label: "Kids Socks" },
+  { href: "/shop/?category=winter-caps", label: "Winter Caps" },
   { href: "/shop/?new=true", label: "New Arrivals" },
   { href: "/blog/", label: "Blog" },
   { href: "/about/", label: "About" },
@@ -45,8 +48,8 @@ export function Header() {
           </button>
 
           <Link href="/" className="flex items-center gap-2">
-            <div className="relative h-10 w-10 overflow-hidden rounded-full border border-gold/40 bg-white shadow-sm">
-              <Image src="/Logo.png" alt="ZAMÉ Fashion logo" fill className="object-contain p-1" priority />
+            <div className="relative h-11 w-11 lg:h-12 lg:w-12 shrink-0 overflow-hidden rounded-full border border-gold/50 bg-[#f7e8dd] shadow-sm ring-1 ring-gold/20">
+              <Image src="/Logo.png" alt="ZAMÉ Fashion logo" fill className="object-cover scale-[1.5] -translate-x-[2%] -translate-y-[17%]" priority />
             </div>
             <span className="font-display text-xl sm:text-2xl font-semibold text-charcoal tracking-tight">
               ZAM<span className="text-gold">É</span>

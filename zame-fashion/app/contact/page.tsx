@@ -105,7 +105,7 @@ export default function ContactPage() {
             <div className="flex items-start gap-3">
               <Package className="w-5 h-5 text-gold shrink-0 mt-0.5" />
               <p className="font-body text-sm text-warm-gray">
-                <span className="font-semibold text-charcoal">Delivery charges?</span> Free delivery across Pakistan on orders over PKR 2,000.
+                <span className="font-semibold text-charcoal">Delivery charges?</span> Delivery across Pakistan is Rs 250, free on orders of PKR 2,000 or more. Cash on Delivery is available.
               </p>
             </div>
             <div className="flex items-start gap-3">

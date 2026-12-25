@@ -8,14 +8,16 @@ const footerLinks = {
     { href: "/shop/?new=true", label: "New Arrivals" },
     { href: "/shop/?bestseller=true", label: "Best Sellers" },
     { href: "/shop/?category=hair-clips", label: "Hair Clips" },
-    { href: "/shop/?category=bows", label: "Bows" },
+    { href: "/shop/?category=hair-bows", label: "Hair Bows" },
+    { href: "/shop/?category=headbands", label: "Headbands" },
     { href: "/shop/?category=keychains", label: "Keychains" },
+    { href: "/shop/?category=kids-socks", label: "Kids Socks" },
+    { href: "/shop/?category=winter-caps", label: "Winter Caps" },
     { href: "/shop/?sale=true", label: "Sale" },
   ],
   help: [
     { href: "/shipping-returns/", label: "Shipping & Delivery" },
     { href: "/shipping-returns/", label: "Returns & Exchanges" },
-    { href: "/shipping-returns/", label: "Size Guide" },
     { href: "/blog/", label: "FAQs & Guides" },
     { href: "/contact/", label: "Contact Us" },
   ],
@@ -35,8 +37,6 @@ const footerLinks = {
 
 const socialLinks = [
   { label: "Instagram", href: "https://instagram.com/zame_fashion" },
-  { label: "Facebook", href: "#" },
-  { label: "TikTok", href: "#" },
 ];
 
 export function Footer() {
@@ -47,10 +47,10 @@ export function Footer() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: Truck, title: "Free Shipping", desc: "On orders over PKR 2,000" },
+              { icon: Truck, title: "Delivery Rs 250", desc: "Free on orders of PKR 2,000 or more" },
               { icon: CreditCard, title: "Cash on Delivery", desc: "Pay safely when your order arrives" },
               { icon: RotateCcw, title: "Easy Returns", desc: "7-day hassle-free policy" },
-              { icon: Shield, title: "Quality Guaranteed", desc: "100% imported accessories" },
+              { icon: Shield, title: "Quality Guaranteed", desc: "Checked before dispatch" },
             ].map((item) => (
               <div key={item.title} className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0">
@@ -71,16 +71,15 @@ export function Footer() {
           {/* Brand */}
           <div className="col-span-2 sm:col-span-3 lg:col-span-2">
             <Link href="/" className="flex items-center gap-2 mb-4">
-              <div className="relative h-10 w-10 overflow-hidden rounded-full border border-gold/40 bg-white shadow-sm">
-                <Image src="/Logo.png" alt="ZAMÉ Fashion logo" fill className="object-contain p-1" />
+              <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border border-gold/50 bg-[#f7e8dd] shadow-sm ring-1 ring-gold/20">
+                <Image src="/Logo.png" alt="ZAMÉ Fashion logo" fill className="object-cover scale-[1.5] -translate-x-[2%] -translate-y-[17%]" />
               </div>
               <span className="font-display text-2xl font-semibold tracking-tight">
                 ZAM<span className="text-gold">É</span>
               </span>
             </Link>
             <p className="font-body text-sm text-gray-400 leading-relaxed mb-6 max-w-xs">
-              Premium imported fashion accessories. Hair clips, bows, keychains & more —
-              designed for the cute, confident you. Based in Lahore, Pakistan.
+              Cute hair accessories, socks & winter caps for kids — hair clips, bows, headbands and crochet keychains, delivered across Pakistan with Cash on Delivery.
             </p>
             <div className="flex items-center gap-3 mb-6">
               {socialLinks.map((social) => (

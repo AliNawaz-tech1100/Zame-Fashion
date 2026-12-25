@@ -109,7 +109,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             Shop the look: {post.productLink.label}
           </h2>
           <p className="font-body text-sm text-white/60 mb-5">
-            Free delivery across Pakistan on orders over PKR 2,000 · COD available
+            Delivery Rs 250 · free on orders of PKR 2,000 or more · COD available
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <Link

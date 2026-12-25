@@ -2,7 +2,7 @@ import { Truck, RotateCcw, Clock, MapPin, Package, AlertCircle, CheckCircle } fr
 
 export const metadata = {
   title: "Shipping & Returns | ZAMÉ Fashion",
-  description: "Learn about ZAMÉ Fashion's shipping, delivery, and returns policy. Free shipping on orders over PKR 2,000. 7-day hassle-free returns.",
+  description: "Learn about ZAMÉ Fashion's shipping, delivery, and returns policy. Delivery Rs 250, free on orders of PKR 2,000 or more. 7-day hassle-free returns.",
 };
 
 export default function ShippingReturnsPage() {
@@ -47,9 +47,9 @@ export default function ShippingReturnsPage() {
               <div className="bg-cream rounded-input p-4">
                 <div className="flex items-center gap-2 mb-2">
                   <Package className="w-4 h-4 text-gold" />
-                  <p className="font-body text-sm font-semibold text-charcoal">Free Shipping</p>
+                  <p className="font-body text-sm font-semibold text-charcoal">Delivery Rs 250</p>
                 </div>
-                <p className="font-body text-sm text-warm-gray">On all orders over PKR 2,000</p>
+                <p className="font-body text-sm text-warm-gray">Free on orders of PKR 2,000 or more</p>
               </div>
               <div className="bg-cream rounded-input p-4">
                 <div className="flex items-center gap-2 mb-2">
@@ -62,9 +62,9 @@ export default function ShippingReturnsPage() {
             <div className="border-t border-champagne pt-4">
               <h3 className="font-body text-sm font-semibold text-charcoal mb-2">Shipping Charges</h3>
               <ul className="space-y-1 font-body text-sm text-warm-gray">
-                <li>• Standard Delivery: PKR 250 (free over PKR 2,000)</li>
-                <li>• Express Delivery (Lahore & Karachi): PKR 400</li>
-                <li>• Remote Areas: PKR 350</li>
+                <li>• Standard Delivery: PKR 250</li>
+                <li>• Free Delivery: on orders of PKR 2,000 or more</li>
+                <li>• Cash on Delivery available nationwide</li>
               </ul>
             </div>
           </div>
