@@ -73,7 +73,7 @@ export function Footer() {
               <a href="https://instagram.com/zame_fashion" target="_blank" rel="noopener noreferrer" className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold transition-colors" aria-label="Instagram">
                 <Instagram className="w-5 h-5" />
               </a>
-              <a href="mailto:alinawazahad@gmail.com" className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold transition-colors" aria-label="Email">
+              <a href="mailto:mian929929@gmail.com" className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold transition-colors" aria-label="Email">
                 <Mail className="w-5 h-5" />
               </a>
             </div>

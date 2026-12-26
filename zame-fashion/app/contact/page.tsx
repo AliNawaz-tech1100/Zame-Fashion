@@ -45,7 +45,7 @@ export default function ContactPage() {
               <p className="font-body text-sm text-warm-gray">@zame_fashion — DM us anytime</p>
             </a>
             <a
-              href="mailto:alinawazahad@gmail.com"
+              href="mailto:mian929929@gmail.com"
               className="bg-cream rounded-input p-4 block hover:bg-blush transition-colors"
             >
               <div className="flex items-center gap-2 mb-2">
@@ -53,7 +53,7 @@ export default function ContactPage() {
                 <p className="font-body text-sm font-semibold text-charcoal">Email</p>
               </div>
               <p className="font-body text-sm text-warm-gray">
-                alinawazahad@gmail.com — please include your order number (if you have one) in the subject line.
+                mian929929@gmail.com — please include your order number (if you have one) in the subject line.
               </p>
             </a>
             <div className="bg-cream rounded-input p-4">
@@ -77,8 +77,8 @@ export default function ContactPage() {
           </div>
           <p className="font-body text-sm text-warm-gray mt-6">
             To message us, email{" "}
-            <a href="mailto:alinawazahad@gmail.com" className="text-gold underline underline-offset-2">
-              alinawazahad@gmail.com
+            <a href="mailto:mian929929@gmail.com" className="text-gold underline underline-offset-2">
+              mian929929@gmail.com
             </a>{" "}
             with your name, phone number, order number (if applicable), and your message — or DM us on{" "}
             <a
@@ -139,8 +139,8 @@ export default function ContactPage() {
           </h2>
           <p className="font-body text-sm leading-relaxed text-warm-gray">
             For bulk orders, salon / boutique stocking, or creator collaborations, email{" "}
-            <a href="mailto:alinawazahad@gmail.com" className="text-gold underline underline-offset-2">
-              alinawazahad@gmail.com
+            <a href="mailto:mian929929@gmail.com" className="text-gold underline underline-offset-2">
+              mian929929@gmail.com
             </a>{" "}
             with the subject &quot;Wholesale&quot; or &quot;Collaboration&quot; and tell us quantities and timelines.
           </p>

@@ -198,7 +198,7 @@ export const privacySections: LegalSection[] = [
     "blocks": [
       {
         "type": "paragraph",
-        "text": "You may request to access, correct, or delete the personal information we hold about you, or ask us to stop sending you marketing messages, by contacting us at alinawazahad@gmail.com. We will respond within a reasonable time."
+        "text": "You may request to access, correct, or delete the personal information we hold about you, or ask us to stop sending you marketing messages, by contacting us at mian929929@gmail.com. We will respond within a reasonable time."
       }
     ]
   },
@@ -225,7 +225,7 @@ export const privacySections: LegalSection[] = [
     "blocks": [
       {
         "type": "paragraph",
-        "text": "If you have any questions about this Privacy Policy, contact: ZAMÉ Fashion Email: alinawazahad@gmail.com Location: Lahore, Pakistan Website: https://zamefashion.com Instagram: @zame_fashion"
+        "text": "If you have any questions about this Privacy Policy, contact: ZAMÉ Fashion Email: mian929929@gmail.com Location: Lahore, Pakistan Website: https://zamefashion.com Instagram: @zame_fashion"
       }
     ]
   }
@@ -343,7 +343,7 @@ export const termsSections: LegalSection[] = [
         "items": [
           "The item must be unused, unworn, unwashed, and in its original condition and packaging, with any tags intact.",
           "For hygiene reasons, items that have been worn or used cannot be exchanged unless they arrived damaged or defective.",
-          "To start an exchange, contact us within 7 days of delivery at alinawazahad@gmail.com or via Instagram @zame_fashion with your order number.",
+          "To start an exchange, contact us within 7 days of delivery at mian929929@gmail.com or via Instagram @zame_fashion with your order number.",
           "Exchanges are for another item or size/style of equal value, or store credit if the requested item is unavailable. Any price difference will be settled at the time of exchange.",
           "Customers may be responsible for return courier charges unless the item was damaged, defective, or sent incorrectly by us — in those cases we will cover reasonable return shipping.",
           "Refunds, where applicable (for example, a prepaid order that cannot be fulfilled), will be processed through the original payment method or by bank transfer / mobile wallet as agreed, within a reasonable processing time after we receive and inspect the returned item."
@@ -493,7 +493,7 @@ export const affiliateSections: LegalSection[] = [
     "blocks": [
       {
         "type": "paragraph",
-        "text": "If anything here is unclear, contact us at alinawazahad@gmail.com or on Instagram @zame_fashion. Thank you for supporting a small Pakistani business — affiliate income helps us keep publishing free styling guides."
+        "text": "If anything here is unclear, contact us at mian929929@gmail.com or on Instagram @zame_fashion. Thank you for supporting a small Pakistani business — affiliate income helps us keep publishing free styling guides."
       }
     ]
   }
@@ -581,7 +581,7 @@ export const disclaimerSections: LegalSection[] = [
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Questions about this Disclaimer: alinawazahad@gmail.com — ZAMÉ Fashion, Lahore, Pakistan."
+        "text": "Questions about this Disclaimer: mian929929@gmail.com — ZAMÉ Fashion, Lahore, Pakistan."
       }
     ]
   }

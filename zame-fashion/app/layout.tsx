@@ -16,7 +16,7 @@ const organizationSchema = {
       url: siteConfig.url,
       logo: "https://zamefashion.com/Logo.png",
       description: siteConfig.description,
-      email: "alinawazahad@gmail.com",
+      email: "mian929929@gmail.com",
       foundingDate: "2024",
       address: {
         "@type": "PostalAddress",
@@ -26,7 +26,7 @@ const organizationSchema = {
       sameAs: ["https://instagram.com/zame_fashion"],
       contactPoint: {
         "@type": "ContactPoint",
-        email: "alinawazahad@gmail.com",
+        email: "mian929929@gmail.com",
         contactType: "customer service",
         areaServed: "PK",
         availableLanguage: ["en", "ur"],
