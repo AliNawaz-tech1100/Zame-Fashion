@@ -56,6 +56,9 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://zamefashion.com"),
+  verification: {
+    google: "y-o4gHDhNYgaknZ9PDYs1HpSfEHbyIoNvgw-_8oyCiI",
+  },
   title: {
     default: "Kids Hair Accessories, Socks & Winter Caps | ZAMÉ Pakistan",
     template: "%s | ZAMÉ Fashion",
