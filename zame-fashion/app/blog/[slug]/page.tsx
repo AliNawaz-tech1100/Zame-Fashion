@@ -5,11 +5,6 @@ import { Clock, Calendar, ArrowRight, ShoppingBag } from "lucide-react";
 import { blogPosts, getBlogPost } from "@/data/blog";
 import { SectionBlocks } from "@/components/content/SectionBlocks";
 
-// TODO (Ali): Affiliate links — after Daraz Affiliate / Amazon Associates approval,
-// add tracked affiliate links for the external products mentioned in each article
-// (see the launch pack) and disclose them inline. Until then, articles link only
-// to ZAMÉ's own shop via the "Shop similar styles" / product cards below.
-
 export function generateStaticParams() {
   return blogPosts.map((post) => ({ slug: post.slug }));
 }
@@ -80,7 +75,12 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           <p className="font-body text-white/60 max-w-2xl mx-auto mb-6">{post.excerpt}</p>
           <div className="flex items-center justify-center gap-6 font-body text-xs text-white/50">
             <span className="inline-flex items-center gap-1.5">
-              <Calendar className="w-4 h-4" /> 28 November 2026
+              <Calendar className="w-4 h-4" />{" "}
+              {new Date(`${post.date}T00:00:00`).toLocaleDateString("en-GB", {
+                day: "numeric",
+                month: "long",
+                year: "numeric",
+              })}
             </span>
             <span className="inline-flex items-center gap-1.5">
               <Clock className="w-4 h-4" /> {post.readingTime} min read
@@ -174,18 +174,6 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             </div>
           </section>
         )}
-
-        <p className="font-body text-xs text-warm-gray mt-10 text-center">
-          Some links in our guides may be affiliate links — see our{" "}
-          <Link href="/affiliate-disclosure/" className="text-gold underline underline-offset-2">
-            Affiliate Disclosure
-          </Link>{" "}
-          and{" "}
-          <Link href="/disclaimer/" className="text-gold underline underline-offset-2">
-            Disclaimer
-          </Link>
-          .
-        </p>
       </article>
     </div>
   );
